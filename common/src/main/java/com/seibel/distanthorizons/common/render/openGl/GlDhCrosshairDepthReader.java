@@ -50,11 +50,13 @@ public class GlDhCrosshairDepthReader
 	
 	private GlDhCrosshairDepthReader() { }
 	
+	/** does nothing if a read is already in progress (doesn't block/stutter the frame) */
 	public void tryRead(int framebufferId, int width, int height, DhApiRenderParam renderParams)
 	{
 		// the running read finishes first
 		if (this.readFence != 0)
 		{
+			// wait until the fence has finished
 			if (LWJGL.glClientWaitSync(this.readFence, 0, 0) == GL32.GL_TIMEOUT_EXPIRED)
 			{
 				return;
@@ -70,6 +72,7 @@ public class GlDhCrosshairDepthReader
 			LWJGL.glBindBuffer(GL21.GL_PIXEL_PACK_BUFFER, 0);
 		}
 		
+		// don't try reading the depth if we aren't zoomed (the depth isn't needed)
 		if (CameraZoom.INSTANCE.magnification <= CameraZoom.NOT_ZOOMED_MAGNIFICATION)
 		{
 			return;
@@ -82,10 +85,12 @@ public class GlDhCrosshairDepthReader
 			LWJGL.glBufferData(GL21.GL_PIXEL_PACK_BUFFER, Float.BYTES, GL15.GL_STREAM_READ);
 		}
 		
+		// read the one pixel in the center of the screen
 		GLMC.glBindFramebuffer(GL30.GL_READ_FRAMEBUFFER, framebufferId);
 		LWJGL.glBindBuffer(GL21.GL_PIXEL_PACK_BUFFER, this.depthBufferId);
 		LWJGL.glReadPixels(width / 2, height / 2, 1, 1, GL11.GL_DEPTH_COMPONENT, GL11.GL_FLOAT, 0);
 		LWJGL.glBindBuffer(GL21.GL_PIXEL_PACK_BUFFER, 0);
+		
 		this.readFence = LWJGL.glFenceSync(GL32.GL_SYNC_GPU_COMMANDS_COMPLETE, 0);
 	}
 	

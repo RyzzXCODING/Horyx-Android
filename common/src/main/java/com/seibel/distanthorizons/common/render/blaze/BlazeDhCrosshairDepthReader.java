@@ -61,12 +61,14 @@ public class BlazeDhCrosshairDepthReader
 
 
 	private BlazeDhCrosshairDepthReader() { }
-
+	
+	/** does nothing if a read is already in progress (doesn't block/stutter the frame) */
 	public void tryRead(BlazeTextureWrapper depthTexture, DhApiRenderParam renderParams)
 	{
 		// the running copy finishes first
 		if (this.copyFence != null)
 		{
+			// wait until the fence has finished
 			if (!this.copyFence.awaitCompletion(0))
 			{
 				return;
@@ -84,7 +86,8 @@ public class BlazeDhCrosshairDepthReader
 				CameraZoom.INSTANCE.setCrosshairTarget(mappedView.data().getFloat(0), (RenderParam) renderParams);
 			}
 		}
-
+		
+		// don't try reading the depth if we aren't zoomed (the depth isn't needed)
 		if (CameraZoom.INSTANCE.magnification <= CameraZoom.NOT_ZOOMED_MAGNIFICATION
 			|| depthTexture.isEmpty())
 		{
@@ -98,6 +101,7 @@ public class BlazeDhCrosshairDepthReader
 			this.depthBuffer = GPU_DEVICE.createBuffer(() -> "distantHorizons:CrosshairDepth", usage, Float.BYTES);
 		}
 
+		// read the one pixel in the center of the screen
 		int centerX = depthTexture.getWidth() / 2;
 		int centerY = depthTexture.getHeight() / 2;
 		#if MC_VER <= MC_26_3_0
@@ -105,6 +109,7 @@ public class BlazeDhCrosshairDepthReader
 		#else
 		COMMAND_ENCODER.copyTextureToBuffer(depthTexture.getTexture(), this.depthBuffer, 0, 0, centerX, centerY, 1, 1);
 		#endif
+		
 		this.copyFence = COMMAND_ENCODER.createFence();
 	}
 
