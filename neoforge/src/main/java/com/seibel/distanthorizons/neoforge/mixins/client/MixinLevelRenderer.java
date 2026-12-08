@@ -69,7 +69,7 @@ import org.joml.Vector4f;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 import net.minecraft.client.renderer.state.level.CameraRenderState;
-#elif MC_VER <= MC_26_3_0
+#elif MC_VER <= MC_26_4_0
 import net.minecraft.client.renderer.chunk.ChunkSectionsToRender;
 import net.minecraft.client.renderer.feature.FeatureRenderDispatcher;
 #endif
