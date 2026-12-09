@@ -9,12 +9,18 @@ Horyx Android Edition generates and renders simplified terrain beyond the normal
 This is a personal-use fork based on Distant Horizons, rebranded and optimized for Android devices with 3 GB - 4 GB total RAM running Minecraft Java through Zalith Launcher 2 Plus with the MobileGlues renderer.
 
 ## Critical Fix: Zstandard Android Compatibility
-
 **Root cause:** The zstd-jni native library ships Linux/glibc `.so` binaries that depend on `libpthread.so.0`, which is unavailable on Android's Bionic libc. When `Initializer.preConfigInit()` called `Zstd.compress()`, the native library failed to load with `java.lang.UnsatisfiedLinkError: libpthread.so.0 not found`, crashing Minecraft on startup.
 
 **Fix:** Implemented a platform-aware Zstandard backend system:
 - **Desktop (Linux/Windows/macOS):** Uses the native zstd-jni library as before
 - **Android ARM64:** Uses a pure Java Zstandard implementation (Zstandard frame format RFC 8478) that requires no native libraries
+
+## Critical Fix: SQLite JDBC Native Library on Android
+**Root cause:** The SQLite JDBC native library ships Linux/glibc `.so` binaries that depend on `libsqlitejdbc.so`, which is unavailable on Android's Bionic libc. When `Initializer.preConfigInit()` called `SQLiteJDBCLoader.initialize()`, the native library failed to load with `java.lang.UnsatisfiedLinkError: no sqlitejdbc in java.library.path`, crashing Minecraft on startup.
+
+**Fix:** Implemented platform-aware SQLite loading:
+- **Desktop (Linux/Windows/macOS):** Uses the native SQLite JDBC library as before
+- **Android ARM64:** Skips native library loading, sets `SQLITE_NATIVE_AVAILABLE = false`. SQLite-dependent features (LOD data persistence) will be unavailable on Android, but Minecraft will start successfully.
 
 ## Features
 
@@ -52,7 +58,7 @@ This is a personal-use fork based on Distant Horizons, rebranded and optimized f
 1. Install [Fabric Loader 0.20.1](https://fabricmc.net/use/installer/) for Minecraft 26.3
 2. Install [Fabric API](https://modrinth.com/mod/fabric-api/versions) for MC 26.3
 3. Install [Zalith Launcher 2 Plus](https://zalith.dev/) with MobileGlues renderer
-4. Download `Horyx-Android-26.3-Fabric-0.20.1.jar` from [GitHub Releases](https://github.com/RyzzXCODING/Horyx-Android/releases/tag/v1.0.1-android-fix-mc26.3)
+4. Download `Horyx-Android-26.3-Fabric-0.20.1.jar` from [GitHub Releases](https://github.com/RyzzXCODING/Horyx-Android/releases/tag/v1.0.2-android-fix-mc26.3)
 5. Place the JAR in your `mods` folder
 
 ## Compatibility
@@ -92,7 +98,7 @@ The built JAR will be in `fabric/build/libs/`.
 
 ## Release
 
-The release artifact is available as `Horyx-Android-26.3-Fabric-0.20.1.jar` from [GitHub Releases](https://github.com/RyzzXCODING/Horyx-Android/releases/tag/v1.0.1-android-fix-mc26.3).
+The release artifact is available as `Horyx-Android-26.3-Fabric-0.20.1.jar` from [GitHub Releases](https://github.com/RyzzXCODING/Horyx-Android/releases/tag/v1.0.2-android-fix-mc26.3).
 
 ## Testing Status
 
@@ -100,7 +106,7 @@ The release artifact is available as `Horyx-Android-26.3-Fabric-0.20.1.jar` from
 - Java compilation: PASSED
 - Fabric compilation: PASSED
 - Core compilation: PASSED
-- Existing automated tests: PASSED
+- Existing automated tests: PASSED (58 tests, 0 failures)
 - Mixin validation: PASSED
 - Resource validation: PASSED
 - Metadata validation: PASSED
@@ -133,4 +139,5 @@ This is a personal-use fork not intended for redistribution. The original author
 - Thermal throttling behavior not measured on real devices
 - No FPS benchmarks claimed (no verified measurements available)
 - Zalith Launcher 2 Plus integration not tested on actual devices
+- SQLite native library not available on Android ARM64 - LOD data persistence unavailable on Android
 - Cross-backend Zstandard compatibility: native compress → pure Java decompress not supported (native backend uses compressed blocks requiring FSE decoding not implemented in pure Java)
