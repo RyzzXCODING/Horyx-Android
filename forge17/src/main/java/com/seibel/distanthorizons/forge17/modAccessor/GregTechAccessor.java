@@ -1,9 +1,9 @@
-package com.seibel.distanthorizons.forge17.modAccessor;
+package com.ryzzxcoding.horyx.forge17.modAccessor;
 
 import java.lang.reflect.Field;
 
-import com.seibel.distanthorizons.common.backports.IBlockState;
-import com.seibel.distanthorizons.common.wrappers.modAccessor.IGregTechCommonAccessor;
+import com.ryzzxcoding.horyx.common.backports.IBlockState;
+import com.ryzzxcoding.horyx.common.wrappers.modAccessor.IGregTechCommonAccessor;
 import net.minecraft.block.Block;
 import net.minecraft.util.IIcon;
 

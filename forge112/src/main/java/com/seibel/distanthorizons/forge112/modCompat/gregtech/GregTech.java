@@ -1,6 +1,6 @@
-package com.seibel.distanthorizons.forge112.modCompat.gregtech;
+package com.ryzzxcoding.horyx.forge112.modCompat.gregtech;
 
-import com.seibel.distanthorizons.forge112.mixins.client.gregtech.AccessorCableRenderer;
+import com.ryzzxcoding.horyx.forge112.mixins.client.gregtech.AccessorCableRenderer;
 import gregtech.api.pipenet.block.BlockPipe;
 import gregtech.api.pipenet.block.IPipeType;
 import gregtech.api.pipenet.tile.IPipeTile;

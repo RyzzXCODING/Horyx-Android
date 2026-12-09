@@ -17,7 +17,7 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.neoforge.mixins.client;
+package com.ryzzxcoding.horyx.neoforge.mixins.client;
 
 #if MC_VER <= MC_1_21_11
 import net.minecraft.world.entity.Entity;
@@ -36,7 +36,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 #if MC_VER <= MC_26_2_0
 #else
-import com.seibel.distanthorizons.common.commonMixins.MixinProjectionMatrixBufferCommon;
+import com.ryzzxcoding.horyx.common.commonMixins.MixinProjectionMatrixBufferCommon;
 import com.mojang.renderpearl.api.buffers.GpuBufferSlice;
 import org.joml.Matrix4f;
 #endif

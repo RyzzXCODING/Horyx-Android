@@ -17,24 +17,24 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.neoforge;
+package com.ryzzxcoding.horyx.neoforge;
 
 import com.mojang.blaze3d.platform.InputConstants;
-import com.seibel.distanthorizons.api.enums.config.EDhApiRenderingApi;
-import com.seibel.distanthorizons.common.AbstractModInitializer;
-import com.seibel.distanthorizons.common.util.DebugKeybindHandler;
-import com.seibel.distanthorizons.common.util.ProxyUtil;
-import com.seibel.distanthorizons.common.wrappers.minecraft.MinecraftRenderWrapper;
-import com.seibel.distanthorizons.common.wrappers.world.ClientLevelWrapper;
-import com.seibel.distanthorizons.core.api.internal.ClientApi;
-import com.seibel.distanthorizons.core.api.internal.SharedApi;
-import com.seibel.distanthorizons.core.dependencyInjection.SingletonInjector;
-import com.seibel.distanthorizons.core.logging.DhLoggerBuilder;
-import com.seibel.distanthorizons.core.util.threading.ThreadPoolUtil;
+import com.ryzzxcoding.horyx.api.enums.config.EDhApiRenderingApi;
+import com.ryzzxcoding.horyx.common.AbstractModInitializer;
+import com.ryzzxcoding.horyx.common.util.DebugKeybindHandler;
+import com.ryzzxcoding.horyx.common.util.ProxyUtil;
+import com.ryzzxcoding.horyx.common.wrappers.minecraft.MinecraftRenderWrapper;
+import com.ryzzxcoding.horyx.common.wrappers.world.ClientLevelWrapper;
+import com.ryzzxcoding.horyx.core.api.internal.ClientApi;
+import com.ryzzxcoding.horyx.core.api.internal.SharedApi;
+import com.ryzzxcoding.horyx.core.dependencyInjection.SingletonInjector;
+import com.ryzzxcoding.horyx.core.logging.DhLoggerBuilder;
+import com.ryzzxcoding.horyx.core.util.threading.ThreadPoolUtil;
 
-import com.seibel.distanthorizons.core.wrapperInterfaces.minecraft.IMinecraftClientWrapper;
-import com.seibel.distanthorizons.core.wrapperInterfaces.minecraft.IMinecraftRenderWrapper;
-import com.seibel.distanthorizons.core.wrapperInterfaces.world.ILevelWrapper;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.minecraft.IMinecraftClientWrapper;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.minecraft.IMinecraftRenderWrapper;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.world.ILevelWrapper;
 import net.minecraft.world.level.LevelAccessor;
 
 import net.neoforged.neoforge.client.event.RenderLevelStageEvent;
@@ -43,9 +43,9 @@ import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 import net.minecraft.world.level.chunk.ChunkAccess;
 
-import com.seibel.distanthorizons.core.logging.DhLogger;
+import com.ryzzxcoding.horyx.core.logging.DhLogger;
 
-import com.seibel.distanthorizons.common.wrappers.chunk.ChunkWrapper;
+import com.ryzzxcoding.horyx.common.wrappers.chunk.ChunkWrapper;
 
 import net.minecraft.client.Minecraft;
 import net.neoforged.neoforge.client.event.InputEvent;

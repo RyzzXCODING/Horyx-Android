@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge.mixins.client;
+package com.ryzzxcoding.horyx.forge.mixins.client;
 
 #if MC_VER != MC_1_20_1
 
@@ -15,7 +15,7 @@ import net.irisshaders.iris.gl.IrisRenderSystem;
 
 import org.lwjgl.opengl.GL30C;
 
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.IIrisAccessor;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.IIrisAccessor;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;

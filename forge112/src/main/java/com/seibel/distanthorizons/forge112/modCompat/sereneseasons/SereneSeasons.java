@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge112.modCompat.sereneseasons;
+package com.ryzzxcoding.horyx.forge112.modCompat.sereneseasons;
 
 import net.minecraft.world.biome.Biome;
 import sereneseasons.api.season.ISeasonColorProvider;

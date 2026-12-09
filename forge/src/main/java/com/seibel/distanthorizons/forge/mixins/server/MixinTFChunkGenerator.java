@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge.mixins.server;
+package com.ryzzxcoding.horyx.forge.mixins.server;
 
 import net.minecraft.world.level.chunk.ChunkGenerator;
 import org.spongepowered.asm.mixin.Mixin;

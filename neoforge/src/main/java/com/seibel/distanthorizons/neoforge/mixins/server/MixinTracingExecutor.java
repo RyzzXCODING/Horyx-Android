@@ -17,7 +17,7 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.neoforge.mixins.server;
+package com.ryzzxcoding.horyx.neoforge.mixins.server;
 
 #if MC_VER < MC_1_21_3
 import org.spongepowered.asm.mixin.Mixin;
@@ -35,8 +35,8 @@ public class MixinTracingExecutor
 }
 #else
 
-import com.seibel.distanthorizons.api.DhApi;
-import com.seibel.distanthorizons.core.util.objects.RunOnThisThreadExecutorService;
+import com.ryzzxcoding.horyx.api.DhApi;
+import com.ryzzxcoding.horyx.core.util.objects.RunOnThisThreadExecutorService;
 import net.minecraft.TracingExecutor;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

@@ -1,6 +1,6 @@
-package com.seibel.distanthorizons.lwjgl.lwjgl3;
+package com.ryzzxcoding.horyx.lwjgl.lwjgl3;
 
-import com.seibel.distanthorizons.lwjgl.AbstractMemoryStack;
+import com.ryzzxcoding.horyx.lwjgl.AbstractMemoryStack;
 
 import java.nio.ByteBuffer;
 import java.nio.FloatBuffer;

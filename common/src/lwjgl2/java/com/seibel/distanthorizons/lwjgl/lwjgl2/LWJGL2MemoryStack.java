@@ -1,6 +1,6 @@
-package com.seibel.distanthorizons.lwjgl.lwjgl2;
+package com.ryzzxcoding.horyx.lwjgl.lwjgl2;
 
-import com.seibel.distanthorizons.lwjgl.AbstractMemoryStack;
+import com.ryzzxcoding.horyx.lwjgl.AbstractMemoryStack;
 
 import java.nio.ByteBuffer;
 import java.nio.FloatBuffer;
@@ -10,9 +10,9 @@ import java.nio.ShortBuffer;
 
 public class LWJGL2MemoryStack extends AbstractMemoryStack
 {
-    private final com.seibel.distanthorizons.lwjgl.lwjgl2.memory.MemoryStack delegate;
+    private final com.ryzzxcoding.horyx.lwjgl.lwjgl2.memory.MemoryStack delegate;
 
-    public LWJGL2MemoryStack(com.seibel.distanthorizons.lwjgl.lwjgl2.memory.MemoryStack delegate) {
+    public LWJGL2MemoryStack(com.ryzzxcoding.horyx.lwjgl.lwjgl2.memory.MemoryStack delegate) {
         this.delegate = delegate;
     }
 

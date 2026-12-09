@@ -17,18 +17,18 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge112;
+package com.ryzzxcoding.horyx.forge112;
 
-import com.seibel.distanthorizons.common.AbstractModInitializer;
-import com.seibel.distanthorizons.common.commonMixins.MixinChunkMapCommon;
-import com.seibel.distanthorizons.common.wrappers.misc.ServerPlayerWrapper;
-import com.seibel.distanthorizons.common.util.threading.ServerThreadTaskHandler;
-import com.seibel.distanthorizons.common.wrappers.world.ServerLevelWrapper;
-import com.seibel.distanthorizons.core.api.internal.ServerApi;
-import com.seibel.distanthorizons.core.dependencyInjection.SingletonInjector;
-import com.seibel.distanthorizons.core.logging.DhLogger;
-import com.seibel.distanthorizons.core.logging.DhLoggerBuilder;
-import com.seibel.distanthorizons.core.wrapperInterfaces.misc.IPluginPacketSender;
+import com.ryzzxcoding.horyx.common.AbstractModInitializer;
+import com.ryzzxcoding.horyx.common.commonMixins.MixinChunkMapCommon;
+import com.ryzzxcoding.horyx.common.wrappers.misc.ServerPlayerWrapper;
+import com.ryzzxcoding.horyx.common.util.threading.ServerThreadTaskHandler;
+import com.ryzzxcoding.horyx.common.wrappers.world.ServerLevelWrapper;
+import com.ryzzxcoding.horyx.core.api.internal.ServerApi;
+import com.ryzzxcoding.horyx.core.dependencyInjection.SingletonInjector;
+import com.ryzzxcoding.horyx.core.logging.DhLogger;
+import com.ryzzxcoding.horyx.core.logging.DhLoggerBuilder;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.misc.IPluginPacketSender;
 import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.world.World;
 import net.minecraft.world.WorldServer;

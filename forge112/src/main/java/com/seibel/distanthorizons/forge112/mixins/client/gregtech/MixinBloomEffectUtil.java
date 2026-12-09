@@ -1,6 +1,6 @@
-package com.seibel.distanthorizons.forge112.mixins.client.gregtech;
+package com.ryzzxcoding.horyx.forge112.mixins.client.gregtech;
 
-import com.seibel.distanthorizons.common.wrappers.minecraft.MinecraftRenderWrapper;
+import com.ryzzxcoding.horyx.common.wrappers.minecraft.MinecraftRenderWrapper;
 import gregtech.client.utils.BloomEffectUtil;
 import gregtech.client.utils.RenderUtil;
 import net.minecraft.client.shader.Framebuffer;

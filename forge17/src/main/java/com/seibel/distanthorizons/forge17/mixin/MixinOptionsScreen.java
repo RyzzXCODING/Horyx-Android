@@ -13,9 +13,9 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge17.mixin;
+package com.ryzzxcoding.horyx.forge17.mixin;
 
-import com.seibel.distanthorizons.common.wrappers.gui.DhScreenUtil;
+import com.ryzzxcoding.horyx.common.wrappers.gui.DhScreenUtil;
 import net.minecraft.client.gui.GuiButton;
 import net.minecraft.client.gui.GuiOptions;
 import net.minecraft.client.gui.GuiScreen;
@@ -26,10 +26,10 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import com.seibel.distanthorizons.common.wrappers.gui.GetConfigScreen;
-import com.seibel.distanthorizons.common.wrappers.gui.TexturedButtonWidget;
-import com.seibel.distanthorizons.core.config.Config;
-import com.seibel.distanthorizons.coreapi.ModInfo;
+import com.ryzzxcoding.horyx.common.wrappers.gui.GetConfigScreen;
+import com.ryzzxcoding.horyx.common.wrappers.gui.TexturedButtonWidget;
+import com.ryzzxcoding.horyx.core.config.Config;
+import com.ryzzxcoding.horyx.coreapi.ModInfo;
 
 /**
  * Adds a button to the menu to goto the config

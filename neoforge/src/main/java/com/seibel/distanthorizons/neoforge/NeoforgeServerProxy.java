@@ -1,15 +1,15 @@
-package com.seibel.distanthorizons.neoforge;
+package com.ryzzxcoding.horyx.neoforge;
 
-import com.seibel.distanthorizons.common.AbstractModInitializer;
-import com.seibel.distanthorizons.common.util.ProxyUtil;
-import com.seibel.distanthorizons.common.wrappers.chunk.ChunkWrapper;
-import com.seibel.distanthorizons.common.wrappers.misc.ServerPlayerWrapper;
-import com.seibel.distanthorizons.common.wrappers.world.ServerLevelWrapper;
-import com.seibel.distanthorizons.common.wrappers.worldGeneration.DhChunkGenerator;
-import com.seibel.distanthorizons.core.api.internal.ServerApi;
-import com.seibel.distanthorizons.core.logging.DhLoggerBuilder;
-import com.seibel.distanthorizons.core.wrapperInterfaces.chunk.IChunkWrapper;
-import com.seibel.distanthorizons.core.wrapperInterfaces.world.ILevelWrapper;
+import com.ryzzxcoding.horyx.common.AbstractModInitializer;
+import com.ryzzxcoding.horyx.common.util.ProxyUtil;
+import com.ryzzxcoding.horyx.common.wrappers.chunk.ChunkWrapper;
+import com.ryzzxcoding.horyx.common.wrappers.misc.ServerPlayerWrapper;
+import com.ryzzxcoding.horyx.common.wrappers.world.ServerLevelWrapper;
+import com.ryzzxcoding.horyx.common.wrappers.worldGeneration.DhChunkGenerator;
+import com.ryzzxcoding.horyx.core.api.internal.ServerApi;
+import com.ryzzxcoding.horyx.core.logging.DhLoggerBuilder;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.chunk.IChunkWrapper;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.world.ILevelWrapper;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.LevelAccessor;
@@ -22,7 +22,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.server.ServerAboutToStartEvent;
 import net.neoforged.neoforge.event.server.ServerStoppingEvent;
 
-import com.seibel.distanthorizons.core.logging.DhLogger;
+import com.ryzzxcoding.horyx.core.logging.DhLogger;
 
 import java.util.function.Supplier;
 

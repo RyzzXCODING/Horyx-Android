@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.lwjgl;
+package com.ryzzxcoding.horyx.lwjgl;
 
 /**
  * Debug output extension in use for {@link IDebugMessageHandler} callbacks.

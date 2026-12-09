@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.neoforge.mixins.server;
+package com.ryzzxcoding.horyx.neoforge.mixins.server;
 
 #if MC_VER < MC_1_21_4
 
@@ -13,7 +13,7 @@ public class MixinLevelTicks<T>
 
 #else
 
-import com.seibel.distanthorizons.api.DhApi;
+import com.ryzzxcoding.horyx.api.DhApi;
 import net.minecraft.world.ticks.LevelTicks;
 import net.minecraft.world.ticks.ScheduledTick;
 import org.spongepowered.asm.mixin.Mixin;

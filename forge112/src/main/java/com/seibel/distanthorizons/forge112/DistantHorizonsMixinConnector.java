@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge112;
+package com.ryzzxcoding.horyx.forge112;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;

@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.neoforge.wrappers;
+package com.ryzzxcoding.horyx.neoforge.wrappers;
 
 #if MC_VER < MC_1_21_9
 public class NeoforgeTextureUnwrapper

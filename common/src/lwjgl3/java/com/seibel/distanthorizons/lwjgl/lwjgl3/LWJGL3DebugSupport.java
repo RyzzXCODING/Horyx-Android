@@ -1,10 +1,10 @@
-package com.seibel.distanthorizons.lwjgl.lwjgl3;
+package com.ryzzxcoding.horyx.lwjgl.lwjgl3;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.lwjgl.opengl.*;
-import com.seibel.distanthorizons.lwjgl.EDebugExtension;
-import com.seibel.distanthorizons.lwjgl.IDebugMessageHandler;
+import com.ryzzxcoding.horyx.lwjgl.EDebugExtension;
+import com.ryzzxcoding.horyx.lwjgl.IDebugMessageHandler;
 
 /**
  * LWJGL3 debug callback setup helper.

@@ -17,7 +17,7 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge.mixins.client;
+package com.ryzzxcoding.horyx.forge.mixins.client;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 #if MC_VER < MC_1_19_4
@@ -34,13 +34,13 @@ import net.minecraft.client.renderer.LightTexture;
 import org.joml.Matrix4f;
 #endif
 
-import com.seibel.distanthorizons.common.wrappers.minecraft.MinecraftRenderWrapper;
-import com.seibel.distanthorizons.common.wrappers.McObjectConverter;
-import com.seibel.distanthorizons.common.wrappers.chunk.ChunkWrapper;
-import com.seibel.distanthorizons.common.wrappers.world.ClientLevelWrapper;
-import com.seibel.distanthorizons.core.config.Config;
-import com.seibel.distanthorizons.core.api.internal.ClientApi;
-import com.seibel.distanthorizons.core.util.math.DhMat4f;
+import com.ryzzxcoding.horyx.common.wrappers.minecraft.MinecraftRenderWrapper;
+import com.ryzzxcoding.horyx.common.wrappers.McObjectConverter;
+import com.ryzzxcoding.horyx.common.wrappers.chunk.ChunkWrapper;
+import com.ryzzxcoding.horyx.common.wrappers.world.ClientLevelWrapper;
+import com.ryzzxcoding.horyx.core.config.Config;
+import com.ryzzxcoding.horyx.core.api.internal.ClientApi;
+import com.ryzzxcoding.horyx.core.util.math.DhMat4f;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.renderer.LevelRenderer;
 import net.minecraft.client.renderer.RenderType;

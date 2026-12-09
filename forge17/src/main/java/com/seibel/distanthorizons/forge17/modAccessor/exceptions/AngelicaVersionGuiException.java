@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge17.modAccessor.exceptions;
+package com.ryzzxcoding.horyx.forge17.modAccessor.exceptions;
 
 import net.minecraft.client.gui.FontRenderer;
 import net.minecraft.client.gui.GuiErrorScreen;

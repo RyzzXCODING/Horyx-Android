@@ -17,9 +17,9 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.neoforge.wrappers.modAccessor;
+package com.ryzzxcoding.horyx.neoforge.wrappers.modAccessor;
 
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.IModChecker;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.IModChecker;
 import net.neoforged.fml.ModList;
 
 import java.io.File;

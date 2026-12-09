@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge112.mixins.client.gregtech;
+package com.ryzzxcoding.horyx.forge112.mixins.client.gregtech;
 
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
 import org.spongepowered.asm.mixin.Mixin;

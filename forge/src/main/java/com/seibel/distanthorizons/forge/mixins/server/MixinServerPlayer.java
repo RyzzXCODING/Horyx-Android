@@ -17,9 +17,9 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge.mixins.server;
+package com.ryzzxcoding.horyx.forge.mixins.server;
 
-import com.seibel.distanthorizons.common.wrappers.misc.IMixinServerPlayer;
+import com.ryzzxcoding.horyx.common.wrappers.misc.IMixinServerPlayer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.Entity;

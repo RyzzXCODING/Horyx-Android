@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge17.mixin;
+package com.ryzzxcoding.horyx.forge17.mixin;
 
 import net.minecraft.client.network.NetHandlerPlayClient;
 import net.minecraft.network.play.server.S01PacketJoinGame;
@@ -8,7 +8,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import com.seibel.distanthorizons.core.api.internal.ClientApi;
+import com.ryzzxcoding.horyx.core.api.internal.ClientApi;
 
 @Mixin(NetHandlerPlayClient.class)
 public class MixinNetHandlerPlayClient 

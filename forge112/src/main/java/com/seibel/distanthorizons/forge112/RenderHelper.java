@@ -1,7 +1,7 @@
-package com.seibel.distanthorizons.forge112;
+package com.ryzzxcoding.horyx.forge112;
 
-import com.seibel.distanthorizons.common.wrappers.McObjectConverter;
-import com.seibel.distanthorizons.core.util.math.DhMat4f;
+import com.ryzzxcoding.horyx.common.wrappers.McObjectConverter;
+import com.ryzzxcoding.horyx.core.util.math.DhMat4f;
 import org.joml.Matrix4f;
 
 import java.nio.FloatBuffer;

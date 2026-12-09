@@ -1,7 +1,7 @@
-package com.seibel.distanthorizons.forge.mixins.client;
+package com.ryzzxcoding.horyx.forge.mixins.client;
 
-import com.seibel.distanthorizons.common.commonMixins.MixinImmersivePortalsRenderStatesCommon;
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.IImmersivePortalsAccessor;
+import com.ryzzxcoding.horyx.common.commonMixins.MixinImmersivePortalsRenderStatesCommon;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.IImmersivePortalsAccessor;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.injection.At;

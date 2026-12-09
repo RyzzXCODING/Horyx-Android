@@ -1,12 +1,12 @@
 /*
  * Copyright LWJGL. All rights reserved. License terms: https://www.lwjgl.org/license
  */
-package com.seibel.distanthorizons.lwjgl.lwjgl2.memory;
+package com.ryzzxcoding.horyx.lwjgl.lwjgl2.memory;
 
-import static com.seibel.distanthorizons.lwjgl.lwjgl2.memory.Pointer.BITS32;
-import static com.seibel.distanthorizons.lwjgl.lwjgl2.memory.Pointer.BITS64;
-import static com.seibel.distanthorizons.lwjgl.lwjgl2.memory.Pointer.CLONG_SIZE;
-import static com.seibel.distanthorizons.lwjgl.lwjgl2.memory.Pointer.POINTER_SHIFT;
+import static com.ryzzxcoding.horyx.lwjgl.lwjgl2.memory.Pointer.BITS32;
+import static com.ryzzxcoding.horyx.lwjgl.lwjgl2.memory.Pointer.BITS64;
+import static com.ryzzxcoding.horyx.lwjgl.lwjgl2.memory.Pointer.CLONG_SIZE;
+import static com.ryzzxcoding.horyx.lwjgl.lwjgl2.memory.Pointer.POINTER_SHIFT;
 import static java.lang.Character.isHighSurrogate;
 import static java.lang.Character.toCodePoint;
 import static java.lang.Math.min;

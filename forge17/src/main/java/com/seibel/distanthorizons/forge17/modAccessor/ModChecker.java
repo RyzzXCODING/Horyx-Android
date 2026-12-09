@@ -13,13 +13,13 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge17.modAccessor;
+package com.ryzzxcoding.horyx.forge17.modAccessor;
 
 import java.io.File;
 import java.util.Optional;
 import java.util.stream.Stream;
 
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.IModChecker;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.IModChecker;
 
 import cpw.mods.fml.common.Loader;
 import cpw.mods.fml.common.ModContainer;

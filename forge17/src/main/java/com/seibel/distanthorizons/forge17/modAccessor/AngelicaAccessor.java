@@ -1,9 +1,9 @@
-package com.seibel.distanthorizons.forge17.modAccessor;
+package com.ryzzxcoding.horyx.forge17.modAccessor;
 
 import java.awt.Color;
 
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.IAngelicaAccessor;
-import com.seibel.distanthorizons.forge17.modAccessor.exceptions.AngelicaVersionGuiException;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.IAngelicaAccessor;
+import com.ryzzxcoding.horyx.forge17.modAccessor.exceptions.AngelicaVersionGuiException;
 import cpw.mods.fml.common.versioning.VersionParser;
 import cpw.mods.fml.common.versioning.VersionRange;
 import net.coderbot.iris.rendertarget.IRenderTargetExt;

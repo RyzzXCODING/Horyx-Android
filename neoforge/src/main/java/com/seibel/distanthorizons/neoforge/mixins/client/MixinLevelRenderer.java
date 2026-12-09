@@ -17,18 +17,18 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.neoforge.mixins.client;
+package com.ryzzxcoding.horyx.neoforge.mixins.client;
 
 #if MC_VER < MC_1_19_4
-import com.seibel.distanthorizons.core.util.math.DhMat4f;
-import com.seibel.distanthorizons.core.util.math.DhVec3f;
+import com.ryzzxcoding.horyx.core.util.math.DhMat4f;
+import com.ryzzxcoding.horyx.core.util.math.DhVec3f;
 import net.minecraft.client.renderer.RenderType;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Matrix4f;
 import org.lwjgl.opengl.GL33;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 #elif MC_VER < MC_1_21_6
-import com.seibel.distanthorizons.core.util.math.DhMat4f;
+import com.ryzzxcoding.horyx.core.util.math.DhMat4f;
 import net.minecraft.client.renderer.RenderType;
 import com.mojang.blaze3d.vertex.PoseStack;
 import org.joml.Matrix4f;
@@ -37,7 +37,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import com.mojang.blaze3d.buffers.GpuBufferSlice;
 import com.mojang.blaze3d.framegraph.FrameGraphBuilder;
 import com.mojang.blaze3d.resource.GraphicsResourceAllocator;
-import com.seibel.distanthorizons.core.util.math.DhMat4f;
+import com.ryzzxcoding.horyx.core.util.math.DhMat4f;
 import net.minecraft.client.Camera;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.renderer.chunk.ChunkSectionsToRender;
@@ -74,19 +74,19 @@ import net.minecraft.client.renderer.chunk.ChunkSectionsToRender;
 import net.minecraft.client.renderer.feature.FeatureRenderDispatcher;
 #else
 import com.mojang.renderpearl.api.commands.RenderPass;
-import com.seibel.distanthorizons.common.render.blaze.apply.BlazeDhMcCompositeRenderer;
+import com.ryzzxcoding.horyx.common.render.blaze.apply.BlazeDhMcCompositeRenderer;
 import net.minecraft.client.renderer.chunk.ChunkSectionsToRender;
 import net.minecraft.client.renderer.feature.FeatureRenderDispatcher;
 #endif
 
 
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.seibel.distanthorizons.common.wrappers.minecraft.MinecraftRenderWrapper;
-import com.seibel.distanthorizons.common.wrappers.McObjectConverter;
-import com.seibel.distanthorizons.common.wrappers.world.ClientLevelWrapper;
-import com.seibel.distanthorizons.core.api.internal.ClientApi;
-import com.seibel.distanthorizons.coreapi.ModInfo;
-import com.seibel.distanthorizons.core.logging.DhLoggerBuilder;
+import com.ryzzxcoding.horyx.common.wrappers.minecraft.MinecraftRenderWrapper;
+import com.ryzzxcoding.horyx.common.wrappers.McObjectConverter;
+import com.ryzzxcoding.horyx.common.wrappers.world.ClientLevelWrapper;
+import com.ryzzxcoding.horyx.core.api.internal.ClientApi;
+import com.ryzzxcoding.horyx.coreapi.ModInfo;
+import com.ryzzxcoding.horyx.core.logging.DhLoggerBuilder;
 
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.renderer.LevelRenderer;
@@ -97,7 +97,7 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 
-import com.seibel.distanthorizons.core.logging.DhLogger;
+import com.ryzzxcoding.horyx.core.logging.DhLogger;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 

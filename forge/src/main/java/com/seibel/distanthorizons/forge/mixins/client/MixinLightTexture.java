@@ -17,15 +17,15 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge.mixins.client;
+package com.ryzzxcoding.horyx.forge.mixins.client;
 
 
 import com.mojang.blaze3d.platform.NativeImage;
 
-import com.seibel.distanthorizons.common.wrappers.minecraft.MinecraftRenderWrapper;
-import com.seibel.distanthorizons.core.dependencyInjection.SingletonInjector;
-import com.seibel.distanthorizons.core.wrapperInterfaces.minecraft.IMinecraftClientWrapper;
-import com.seibel.distanthorizons.core.wrapperInterfaces.world.IClientLevelWrapper;
+import com.ryzzxcoding.horyx.common.wrappers.minecraft.MinecraftRenderWrapper;
+import com.ryzzxcoding.horyx.core.dependencyInjection.SingletonInjector;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.minecraft.IMinecraftClientWrapper;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.world.IClientLevelWrapper;
 import net.minecraft.client.renderer.LightTexture;
 
 import org.spongepowered.asm.mixin.Final;

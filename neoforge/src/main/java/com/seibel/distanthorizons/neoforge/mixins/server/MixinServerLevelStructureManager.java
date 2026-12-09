@@ -1,6 +1,6 @@
-package com.seibel.distanthorizons.neoforge.mixins.server;
+package com.ryzzxcoding.horyx.neoforge.mixins.server;
 
-import com.seibel.distanthorizons.common.wrappers.worldGeneration.mimicObject.WorldGenStructFeatManager;
+import com.ryzzxcoding.horyx.common.wrappers.worldGeneration.mimicObject.WorldGenStructFeatManager;
 import net.minecraft.server.level.ServerLevel;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

@@ -1,7 +1,7 @@
-package com.seibel.distanthorizons.forge112.mixins.client;
+package com.ryzzxcoding.horyx.forge112.mixins.client;
 
-import com.seibel.distanthorizons.common.commonMixins.IFramebufferDepthTexture;
-import com.seibel.distanthorizons.forge112.MixinFlags;
+import com.ryzzxcoding.horyx.common.commonMixins.IFramebufferDepthTexture;
+import com.ryzzxcoding.horyx.forge112.MixinFlags;
 import net.minecraft.client.renderer.GlStateManager;
 import net.minecraft.client.renderer.OpenGlHelper;
 import net.minecraft.client.renderer.texture.TextureUtil;
@@ -21,7 +21,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import java.nio.IntBuffer;
 
-import static com.seibel.distanthorizons.lwjgl.LWJGLServiceProvider.LWJGL;
+import static com.ryzzxcoding.horyx.lwjgl.LWJGLServiceProvider.LWJGL;
 
 @Mixin(Framebuffer.class)
 public abstract class MixinFramebuffer implements IFramebufferDepthTexture

@@ -17,15 +17,15 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge112.mixins.client;
+package com.ryzzxcoding.horyx.forge112.mixins.client;
 
 import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
-import com.seibel.distanthorizons.common.wrappers.minecraft.MinecraftRenderWrapper;
-import com.seibel.distanthorizons.common.wrappers.world.ClientLevelWrapper;
-import com.seibel.distanthorizons.core.api.internal.ClientApi;
-import com.seibel.distanthorizons.core.config.Config;
-import com.seibel.distanthorizons.forge112.ForgeMain;
+import com.ryzzxcoding.horyx.common.wrappers.minecraft.MinecraftRenderWrapper;
+import com.ryzzxcoding.horyx.common.wrappers.world.ClientLevelWrapper;
+import com.ryzzxcoding.horyx.core.api.internal.ClientApi;
+import com.ryzzxcoding.horyx.core.config.Config;
+import com.ryzzxcoding.horyx.forge112.ForgeMain;
 import net.minecraft.client.multiplayer.WorldClient;
 import net.minecraft.client.renderer.GlStateManager;
 import net.minecraft.client.renderer.RenderGlobal;
@@ -48,9 +48,9 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 import java.util.Arrays;
 import java.util.Objects;
 
-import static com.seibel.distanthorizons.forge112.RenderHelper.getModelViewMatrix;
-import static com.seibel.distanthorizons.forge112.RenderHelper.getProjectionMatrix;
-import static com.seibel.distanthorizons.lwjgl.LWJGLServiceProvider.LWJGL;
+import static com.ryzzxcoding.horyx.forge112.RenderHelper.getModelViewMatrix;
+import static com.ryzzxcoding.horyx.forge112.RenderHelper.getProjectionMatrix;
+import static com.ryzzxcoding.horyx.lwjgl.LWJGLServiceProvider.LWJGL;
 
 @Mixin(value = RenderGlobal.class, priority = 900)
 public class MixinRenderGlobal

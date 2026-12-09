@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge17.mixin;
+package com.ryzzxcoding.horyx.forge17.mixin;
 
 import net.minecraft.world.biome.BiomeGenBase;
 
@@ -7,7 +7,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import com.seibel.distanthorizons.forge17.BiomeHandler;
+import com.ryzzxcoding.horyx.forge17.BiomeHandler;
 
 @Mixin(BiomeGenBase.class)
 public class MixinBiomeGenBase 

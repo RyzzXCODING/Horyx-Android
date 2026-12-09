@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.lwjgl;
+package com.ryzzxcoding.horyx.lwjgl;
 
 /**
  * OpenGL features that can be queried via {@link ILWJGLService#isFeatureSupported(EGLExtension)}.

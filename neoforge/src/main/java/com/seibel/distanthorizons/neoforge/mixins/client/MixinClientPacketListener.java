@@ -1,6 +1,6 @@
-package com.seibel.distanthorizons.neoforge.mixins.client;
+package com.ryzzxcoding.horyx.neoforge.mixins.client;
 
-import com.seibel.distanthorizons.core.api.internal.ClientApi;
+import com.ryzzxcoding.horyx.core.api.internal.ClientApi;
 import net.minecraft.client.multiplayer.ClientPacketListener;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

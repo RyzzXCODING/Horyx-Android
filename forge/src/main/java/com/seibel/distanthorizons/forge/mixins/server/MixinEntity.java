@@ -1,8 +1,8 @@
 #if MC_VER == MC_1_16_5
 
-package com.seibel.distanthorizons.forge.mixins.server;
+package com.ryzzxcoding.horyx.forge.mixins.server;
 
-import com.seibel.distanthorizons.common.wrappers.misc.IMixinServerPlayer;
+import com.ryzzxcoding.horyx.common.wrappers.misc.IMixinServerPlayer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.level.Level;
@@ -27,7 +27,7 @@ public class MixinEntity
 
 #else
 
-package com.seibel.distanthorizons.forge.mixins.server;
+package com.ryzzxcoding.horyx.forge.mixins.server;
 
 import net.minecraft.world.entity.Entity;
 import org.spongepowered.asm.mixin.Mixin;

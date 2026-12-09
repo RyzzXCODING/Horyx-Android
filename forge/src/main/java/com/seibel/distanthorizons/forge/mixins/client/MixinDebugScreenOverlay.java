@@ -1,6 +1,6 @@
-package com.seibel.distanthorizons.forge.mixins.client;
+package com.ryzzxcoding.horyx.forge.mixins.client;
 
-import com.seibel.distanthorizons.core.logging.f3.F3Screen;
+import com.ryzzxcoding.horyx.core.logging.f3.F3Screen;
 import net.minecraft.client.gui.components.DebugScreenOverlay;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

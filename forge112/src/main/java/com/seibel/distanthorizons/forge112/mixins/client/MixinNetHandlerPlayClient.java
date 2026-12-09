@@ -17,13 +17,13 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge112.mixins.client;
+package com.ryzzxcoding.horyx.forge112.mixins.client;
 
-import com.seibel.distanthorizons.common.util.ProxyUtil;
-import com.seibel.distanthorizons.common.wrappers.chunk.ChunkWrapper;
-import com.seibel.distanthorizons.core.api.internal.ClientApi;
-import com.seibel.distanthorizons.core.api.internal.SharedApi;
-import com.seibel.distanthorizons.core.wrapperInterfaces.world.ILevelWrapper;
+import com.ryzzxcoding.horyx.common.util.ProxyUtil;
+import com.ryzzxcoding.horyx.common.wrappers.chunk.ChunkWrapper;
+import com.ryzzxcoding.horyx.core.api.internal.ClientApi;
+import com.ryzzxcoding.horyx.core.api.internal.SharedApi;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.world.ILevelWrapper;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.WorldClient;
 import net.minecraft.client.network.NetHandlerPlayClient;

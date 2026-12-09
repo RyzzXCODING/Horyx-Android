@@ -17,14 +17,14 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.neoforge.wrappers.modAccessor;
+package com.ryzzxcoding.horyx.neoforge.wrappers.modAccessor;
 
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.AbstractChunkyAccessor;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.AbstractChunkyAccessor;
 
 #if MC_VER <= MC_1_18_2
-import com.seibel.distanthorizons.api.enums.worldGeneration.EDhApiGeneratorPlan;
-import com.seibel.distanthorizons.core.config.Config;
-import com.seibel.distanthorizons.coreapi.ModInfo;
+import com.ryzzxcoding.horyx.api.enums.worldGeneration.EDhApiGeneratorPlan;
+import com.ryzzxcoding.horyx.core.config.Config;
+import com.ryzzxcoding.horyx.coreapi.ModInfo;
 #else
 import org.popcraft.chunky.ChunkyProvider;
 #endif

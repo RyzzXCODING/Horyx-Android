@@ -1,6 +1,6 @@
-package com.seibel.distanthorizons.forge17.modAccessor;
+package com.ryzzxcoding.horyx.forge17.modAccessor;
 
-import com.seibel.distanthorizons.common.wrappers.modAccessor.IRpleCommonAccessor;
+import com.ryzzxcoding.horyx.common.wrappers.modAccessor.IRpleCommonAccessor;
 import net.minecraft.block.Block;
 
 import com.falsepattern.rple.api.common.ServerColorHelper;

@@ -17,9 +17,9 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge.wrappers.modAccessor;
+package com.ryzzxcoding.horyx.forge.wrappers.modAccessor;
 
-import com.seibel.distanthorizons.common.wrappers.modAccessor.AbstractImmersivePortalsAccessorCommon;
+import com.ryzzxcoding.horyx.common.wrappers.modAccessor.AbstractImmersivePortalsAccessorCommon;
 
 public class ImmersivePortalsAccessorForge extends AbstractImmersivePortalsAccessorCommon
 {

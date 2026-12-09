@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.lwjgl;
+package com.ryzzxcoding.horyx.lwjgl;
 
 import java.lang.reflect.Method;
 
@@ -25,11 +25,11 @@ public final class LWJGLServiceProvider
         try 
         {
             Class.forName("org.lwjgl.opengl.GL11C");
-            return constructInstance("com.seibel.distanthorizons.lwjgl.lwjgl3.LWJGL3Service");
+            return constructInstance("com.ryzzxcoding.horyx.lwjgl.lwjgl3.LWJGL3Service");
         } 
 		catch (ClassNotFoundException e) 
 		{
-            return constructInstance("com.seibel.distanthorizons.lwjgl.lwjgl2.LWJGL2Service");
+            return constructInstance("com.ryzzxcoding.horyx.lwjgl.lwjgl2.LWJGL2Service");
         }
     }
 	static ILWJGLService constructInstance(String className)

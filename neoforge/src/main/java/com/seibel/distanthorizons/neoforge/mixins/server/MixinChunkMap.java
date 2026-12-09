@@ -1,6 +1,6 @@
-package com.seibel.distanthorizons.neoforge.mixins.server;
+package com.ryzzxcoding.horyx.neoforge.mixins.server;
 
-import com.seibel.distanthorizons.common.commonMixins.MixinChunkMapCommon;
+import com.ryzzxcoding.horyx.common.commonMixins.MixinChunkMapCommon;
 import net.minecraft.server.level.ChunkMap;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.chunk.ChunkAccess;

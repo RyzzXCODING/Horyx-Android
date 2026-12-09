@@ -17,33 +17,33 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge112;
+package com.ryzzxcoding.horyx.forge112;
 
 import cofh.thermaldynamics.block.BlockDuct;
-import com.seibel.distanthorizons.api.DhApi;
-import com.seibel.distanthorizons.api.methods.events.abstractEvents.DhApiBlockColorOverrideEvent;
-import com.seibel.distanthorizons.api.methods.events.abstractEvents.DhApiBlockStateWrapperCreatedEvent;
-import com.seibel.distanthorizons.api.methods.events.abstractEvents.DhApiBlockTextureOverrideEvent;
-import com.seibel.distanthorizons.api.methods.events.sharedParameterObjects.DhApiEventParam;
-import com.seibel.distanthorizons.core.wrapperInterfaces.modLoader.IForgeMain;
-import com.seibel.distanthorizons.forge112.modAccessor.IrisAccessor;
-import com.seibel.distanthorizons.forge112.modAccessor.ModChecker;
-import com.seibel.distanthorizons.forge112.modCompat.gregtech.GregTech;
-import com.seibel.distanthorizons.forge112.modCompat.quark.Quark;
-import com.seibel.distanthorizons.forge112.modCompat.sereneseasons.SereneSeasons;
-import com.seibel.distanthorizons.forge112.modCompat.thermaldynamics.ThermalDynamics;
-import com.seibel.distanthorizons.common.AbstractModInitializer;
-import com.seibel.distanthorizons.common.commands.CommandInitializer;
-import com.seibel.distanthorizons.common.wrappers.block.ClientBlockStateColorCache;
-import com.seibel.distanthorizons.core.api.internal.ServerApi;
-import com.seibel.distanthorizons.common.util.threading.ServerThreadTaskHandler;
-import com.seibel.distanthorizons.core.dependencyInjection.ModAccessorInjector;
-import com.seibel.distanthorizons.core.dependencyInjection.SingletonInjector;
-import com.seibel.distanthorizons.core.wrapperInterfaces.misc.IPluginPacketSender;
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.IIrisAccessor;
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.IModChecker;
-import com.seibel.distanthorizons.coreapi.ModInfo;
-import com.seibel.distanthorizons.coreapi.util.ColorUtil;
+import com.ryzzxcoding.horyx.api.DhApi;
+import com.ryzzxcoding.horyx.api.methods.events.abstractEvents.DhApiBlockColorOverrideEvent;
+import com.ryzzxcoding.horyx.api.methods.events.abstractEvents.DhApiBlockStateWrapperCreatedEvent;
+import com.ryzzxcoding.horyx.api.methods.events.abstractEvents.DhApiBlockTextureOverrideEvent;
+import com.ryzzxcoding.horyx.api.methods.events.sharedParameterObjects.DhApiEventParam;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modLoader.IForgeMain;
+import com.ryzzxcoding.horyx.forge112.modAccessor.IrisAccessor;
+import com.ryzzxcoding.horyx.forge112.modAccessor.ModChecker;
+import com.ryzzxcoding.horyx.forge112.modCompat.gregtech.GregTech;
+import com.ryzzxcoding.horyx.forge112.modCompat.quark.Quark;
+import com.ryzzxcoding.horyx.forge112.modCompat.sereneseasons.SereneSeasons;
+import com.ryzzxcoding.horyx.forge112.modCompat.thermaldynamics.ThermalDynamics;
+import com.ryzzxcoding.horyx.common.AbstractModInitializer;
+import com.ryzzxcoding.horyx.common.commands.CommandInitializer;
+import com.ryzzxcoding.horyx.common.wrappers.block.ClientBlockStateColorCache;
+import com.ryzzxcoding.horyx.core.api.internal.ServerApi;
+import com.ryzzxcoding.horyx.common.util.threading.ServerThreadTaskHandler;
+import com.ryzzxcoding.horyx.core.dependencyInjection.ModAccessorInjector;
+import com.ryzzxcoding.horyx.core.dependencyInjection.SingletonInjector;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.misc.IPluginPacketSender;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.IIrisAccessor;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.IModChecker;
+import com.ryzzxcoding.horyx.coreapi.ModInfo;
+import com.ryzzxcoding.horyx.coreapi.util.ColorUtil;
 import gregtech.common.pipelike.cable.BlockCable;
 import gregtech.common.pipelike.fluidpipe.BlockFluidPipe;
 import gregtech.common.pipelike.itempipe.BlockItemPipe;
@@ -69,7 +69,7 @@ import vazkii.quark.client.feature.GreenerGrass;
 import java.util.List;
 import java.util.function.Consumer;
 
-import static com.seibel.distanthorizons.common.wrappers.block.ClientBlockStateColorCache.calculateColorFromTexture;
+import static com.ryzzxcoding.horyx.common.wrappers.block.ClientBlockStateColorCache.calculateColorFromTexture;
 
 /**
  * Initialize and setup the Mod. <br>

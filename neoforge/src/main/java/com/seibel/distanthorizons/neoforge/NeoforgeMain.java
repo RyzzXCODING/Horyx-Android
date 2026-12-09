@@ -17,24 +17,24 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.neoforge;
+package com.ryzzxcoding.horyx.neoforge;
 
 import com.mojang.brigadier.CommandDispatcher;
-import com.seibel.distanthorizons.common.AbstractModInitializer;
-import com.seibel.distanthorizons.common.wrappers.gui.DhDebugScreenEntry;
-import com.seibel.distanthorizons.common.wrappers.gui.GetConfigScreen;
-import com.seibel.distanthorizons.common.wrappers.minecraft.MinecraftRenderWrapper;
-import com.seibel.distanthorizons.core.api.internal.ClientApi;
-import com.seibel.distanthorizons.core.api.internal.ServerApi;
-import com.seibel.distanthorizons.core.dependencyInjection.SingletonInjector;
-import com.seibel.distanthorizons.core.network.messages.AbstractNetworkMessage;
-import com.seibel.distanthorizons.core.wrapperInterfaces.minecraft.IMinecraftRenderWrapper;
-import com.seibel.distanthorizons.core.wrapperInterfaces.misc.IPluginPacketSender;
-import com.seibel.distanthorizons.core.wrapperInterfaces.misc.IServerPlayerWrapper;
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.*;
-import com.seibel.distanthorizons.coreapi.ModInfo;
-import com.seibel.distanthorizons.neoforge.wrappers.modAccessor.*;
-import com.seibel.distanthorizons.neoforge.wrappers.NeoforgeMinecraftRenderWrapper;
+import com.ryzzxcoding.horyx.common.AbstractModInitializer;
+import com.ryzzxcoding.horyx.common.wrappers.gui.DhDebugScreenEntry;
+import com.ryzzxcoding.horyx.common.wrappers.gui.GetConfigScreen;
+import com.ryzzxcoding.horyx.common.wrappers.minecraft.MinecraftRenderWrapper;
+import com.ryzzxcoding.horyx.core.api.internal.ClientApi;
+import com.ryzzxcoding.horyx.core.api.internal.ServerApi;
+import com.ryzzxcoding.horyx.core.dependencyInjection.SingletonInjector;
+import com.ryzzxcoding.horyx.core.network.messages.AbstractNetworkMessage;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.minecraft.IMinecraftRenderWrapper;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.misc.IPluginPacketSender;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.misc.IServerPlayerWrapper;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.*;
+import com.ryzzxcoding.horyx.coreapi.ModInfo;
+import com.ryzzxcoding.horyx.neoforge.wrappers.modAccessor.*;
+import com.ryzzxcoding.horyx.neoforge.wrappers.NeoforgeMinecraftRenderWrapper;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.server.MinecraftServer;
 import net.neoforged.bus.api.EventPriority;

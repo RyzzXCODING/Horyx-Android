@@ -1,10 +1,10 @@
-package com.seibel.distanthorizons.neoforge;
+package com.ryzzxcoding.horyx.neoforge;
 
-import com.seibel.distanthorizons.common.CommonPacketPayload;
-import com.seibel.distanthorizons.common.wrappers.misc.ServerPlayerWrapper;
-import com.seibel.distanthorizons.common.AbstractPluginPacketSender;
-import com.seibel.distanthorizons.core.network.messages.AbstractNetworkMessage;
-import com.seibel.distanthorizons.core.wrapperInterfaces.misc.IServerPlayerWrapper;
+import com.ryzzxcoding.horyx.common.CommonPacketPayload;
+import com.ryzzxcoding.horyx.common.wrappers.misc.ServerPlayerWrapper;
+import com.ryzzxcoding.horyx.common.AbstractPluginPacketSender;
+import com.ryzzxcoding.horyx.core.network.messages.AbstractNetworkMessage;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.misc.IServerPlayerWrapper;
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.neoforge.network.PacketDistributor;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;

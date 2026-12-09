@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge17.mixin;
+package com.ryzzxcoding.horyx.forge17.mixin;
 
 import java.awt.image.BufferedImage;
 import java.util.List;
@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import com.seibel.distanthorizons.common.wrappers.interfaces.IMixinTextureAtlasSprite;
+import com.ryzzxcoding.horyx.common.wrappers.interfaces.IMixinTextureAtlasSprite;
 
 @Mixin(TextureAtlasSprite.class)
 public class MixinTextureAtlasSprite implements IMixinTextureAtlasSprite 

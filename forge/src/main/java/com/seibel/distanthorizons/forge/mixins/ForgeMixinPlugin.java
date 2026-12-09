@@ -1,9 +1,9 @@
-package com.seibel.distanthorizons.forge.mixins;
+package com.ryzzxcoding.horyx.forge.mixins;
 
-import com.seibel.distanthorizons.common.commonMixins.AbstractDhMixinPlugin;
-import com.seibel.distanthorizons.forge.wrappers.modAccessor.ModChecker;
-import com.seibel.distanthorizons.core.logging.DhLogger;
-import com.seibel.distanthorizons.core.logging.DhLoggerBuilder;
+import com.ryzzxcoding.horyx.common.commonMixins.AbstractDhMixinPlugin;
+import com.ryzzxcoding.horyx.forge.wrappers.modAccessor.ModChecker;
+import com.ryzzxcoding.horyx.core.logging.DhLogger;
+import com.ryzzxcoding.horyx.core.logging.DhLoggerBuilder;
 import net.minecraftforge.fml.ModList;
 import org.objectweb.asm.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;

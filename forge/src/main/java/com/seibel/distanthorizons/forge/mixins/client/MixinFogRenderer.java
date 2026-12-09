@@ -17,10 +17,10 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge.mixins.client;
+package com.ryzzxcoding.horyx.forge.mixins.client;
 
-import com.seibel.distanthorizons.common.commonMixins.MixinVanillaFogCommon;
-import com.seibel.distanthorizons.core.api.internal.ClientApi;
+import com.ryzzxcoding.horyx.common.commonMixins.MixinVanillaFogCommon;
+import com.ryzzxcoding.horyx.core.api.internal.ClientApi;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;

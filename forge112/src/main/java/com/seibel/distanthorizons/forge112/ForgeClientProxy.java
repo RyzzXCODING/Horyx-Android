@@ -17,28 +17,28 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge112;
+package com.ryzzxcoding.horyx.forge112;
 
-import com.seibel.distanthorizons.common.AbstractModInitializer;
-import com.seibel.distanthorizons.common.commonMixins.MixinChunkMapCommon;
-import com.seibel.distanthorizons.common.util.DebugKeybindHandler;
-import com.seibel.distanthorizons.common.util.ProxyUtil;
-import com.seibel.distanthorizons.common.wrappers.chunk.ChunkWrapper;
-import com.seibel.distanthorizons.core.api.internal.ClientApi;
-import com.seibel.distanthorizons.core.api.internal.ServerApi;
-import com.seibel.distanthorizons.core.api.internal.SharedApi;
-import com.seibel.distanthorizons.core.config.Config;
-import com.seibel.distanthorizons.core.dependencyInjection.SingletonInjector;
-import com.seibel.distanthorizons.core.enums.MinecraftTextFormat;
-import com.seibel.distanthorizons.core.logging.DhLogger;
-import com.seibel.distanthorizons.core.logging.DhLoggerBuilder;
-import com.seibel.distanthorizons.core.logging.f3.F3Screen;
-import com.seibel.distanthorizons.core.network.messages.AbstractNetworkMessage;
-import com.seibel.distanthorizons.core.util.threading.ThreadPoolUtil;
-import com.seibel.distanthorizons.core.wrapperInterfaces.minecraft.IMinecraftClientWrapper;
-import com.seibel.distanthorizons.core.wrapperInterfaces.misc.IPluginPacketSender;
-import com.seibel.distanthorizons.core.wrapperInterfaces.misc.IServerPlayerWrapper;
-import com.seibel.distanthorizons.core.wrapperInterfaces.world.ILevelWrapper;
+import com.ryzzxcoding.horyx.common.AbstractModInitializer;
+import com.ryzzxcoding.horyx.common.commonMixins.MixinChunkMapCommon;
+import com.ryzzxcoding.horyx.common.util.DebugKeybindHandler;
+import com.ryzzxcoding.horyx.common.util.ProxyUtil;
+import com.ryzzxcoding.horyx.common.wrappers.chunk.ChunkWrapper;
+import com.ryzzxcoding.horyx.core.api.internal.ClientApi;
+import com.ryzzxcoding.horyx.core.api.internal.ServerApi;
+import com.ryzzxcoding.horyx.core.api.internal.SharedApi;
+import com.ryzzxcoding.horyx.core.config.Config;
+import com.ryzzxcoding.horyx.core.dependencyInjection.SingletonInjector;
+import com.ryzzxcoding.horyx.core.enums.MinecraftTextFormat;
+import com.ryzzxcoding.horyx.core.logging.DhLogger;
+import com.ryzzxcoding.horyx.core.logging.DhLoggerBuilder;
+import com.ryzzxcoding.horyx.core.logging.f3.F3Screen;
+import com.ryzzxcoding.horyx.core.network.messages.AbstractNetworkMessage;
+import com.ryzzxcoding.horyx.core.util.threading.ThreadPoolUtil;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.minecraft.IMinecraftClientWrapper;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.misc.IPluginPacketSender;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.misc.IServerPlayerWrapper;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.world.ILevelWrapper;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.shader.Framebuffer;
 import net.minecraft.world.World;
@@ -57,7 +57,7 @@ import org.jetbrains.annotations.NotNull;
 import org.lwjgl.input.Keyboard;
 import org.lwjgl.opengl.GL30;
 
-import static com.seibel.distanthorizons.lwjgl.LWJGLServiceProvider.LWJGL;
+import static com.ryzzxcoding.horyx.lwjgl.LWJGLServiceProvider.LWJGL;
 
 import java.util.Arrays;
 import java.util.concurrent.AbstractExecutorService;

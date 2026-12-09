@@ -17,9 +17,9 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.neoforge.wrappers.modAccessor;
+package com.ryzzxcoding.horyx.neoforge.wrappers.modAccessor;
 
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.IC2meAccessor;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.IC2meAccessor;
 
 public class C2meAccessor implements IC2meAccessor
 {

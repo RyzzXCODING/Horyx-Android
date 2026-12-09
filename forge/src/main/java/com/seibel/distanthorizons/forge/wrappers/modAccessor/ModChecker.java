@@ -17,9 +17,9 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge.wrappers.modAccessor;
+package com.ryzzxcoding.horyx.forge.wrappers.modAccessor;
 
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.IModChecker;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.IModChecker;
 import net.minecraftforge.fml.ModList;
 
 import java.io.File;

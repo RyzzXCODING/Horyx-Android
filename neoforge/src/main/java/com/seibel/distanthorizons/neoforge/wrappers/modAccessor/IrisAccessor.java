@@ -17,12 +17,12 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.neoforge.wrappers.modAccessor;
+package com.ryzzxcoding.horyx.neoforge.wrappers.modAccessor;
 
 // 1.20.6 is the lowest version Iris supports Neoforge
 #if MC_VER >= MC_1_20_6
 
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.IIrisAccessor;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.IIrisAccessor;
 
 import net.irisshaders.iris.Iris;
 import net.irisshaders.iris.api.v0.IrisApi;

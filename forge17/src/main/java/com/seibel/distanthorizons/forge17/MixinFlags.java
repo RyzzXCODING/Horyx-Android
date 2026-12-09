@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge17;
+package com.ryzzxcoding.horyx.forge17;
 
 /**
  * Simple flags class with no dependencies, safe to load from any thread

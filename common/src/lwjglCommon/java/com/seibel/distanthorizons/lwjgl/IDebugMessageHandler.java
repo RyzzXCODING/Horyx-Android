@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.lwjgl;
+package com.ryzzxcoding.horyx.lwjgl;
 
 /**
  * Version-agnostic OpenGL debug message callback handler.

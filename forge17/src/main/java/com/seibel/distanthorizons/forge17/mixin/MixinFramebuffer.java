@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge17.mixin;
+package com.ryzzxcoding.horyx.forge17.mixin;
 
 import java.nio.ByteBuffer;
 
@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
-import com.seibel.distanthorizons.forge17.MixinFlags;
+import com.ryzzxcoding.horyx.forge17.MixinFlags;
 
 @Mixin(Framebuffer.class)
 public class MixinFramebuffer 

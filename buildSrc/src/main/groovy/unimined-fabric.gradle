@@ -5,7 +5,7 @@ plugins {
 unimined.minecraft {
     fabric {
         loader gradle.ext.fabric_loader_version
-        accessWidener project(":common").file("src/main/resources/${gradle.ext.accessWidenerVersion}.distanthorizons.accesswidener")
+        accessWidener project(":common").file("src/main/resources/${gradle.ext.accessWidenerVersion}.horyx.accesswidener")
     }
 }
 

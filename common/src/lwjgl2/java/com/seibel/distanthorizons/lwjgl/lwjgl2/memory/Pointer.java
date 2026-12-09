@@ -1,11 +1,11 @@
 /*
  * Copyright LWJGL. All rights reserved. License terms: https://www.lwjgl.org/license
  */
-package com.seibel.distanthorizons.lwjgl.lwjgl2.memory;
+package com.ryzzxcoding.horyx.lwjgl.lwjgl2.memory;
 
-import static com.seibel.distanthorizons.lwjgl.lwjgl2.memory.MemoryUtilities.NULL;
+import static com.ryzzxcoding.horyx.lwjgl.lwjgl2.memory.MemoryUtilities.NULL;
 
-import com.seibel.distanthorizons.core.jar.EPlatform;
+import com.ryzzxcoding.horyx.core.jar.EPlatform;
 import org.jetbrains.annotations.Nullable;
 import org.lwjgl.PointerBuffer;
 import org.lwjgl.Sys;

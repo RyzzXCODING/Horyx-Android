@@ -17,11 +17,11 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge112.modAccessor;
+package com.ryzzxcoding.horyx.forge112.modAccessor;
 
-import com.seibel.distanthorizons.core.logging.DhLogger;
-import com.seibel.distanthorizons.core.logging.DhLoggerBuilder;
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.IIrisAccessor;
+import com.ryzzxcoding.horyx.core.logging.DhLogger;
+import com.ryzzxcoding.horyx.core.logging.DhLoggerBuilder;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.IIrisAccessor;
 import net.coderbot.iris.Iris;
 import net.coderbot.iris.rendertarget.IRenderTargetExt;
 import net.irisshaders.iris.api.v0.IrisApi;

@@ -13,29 +13,29 @@
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge17;
+package com.ryzzxcoding.horyx.forge17;
 
 import java.util.List;
 import java.util.Map;
 import java.util.function.Consumer;
 
-import com.seibel.distanthorizons.common.wrappers.block.IBiomeHandler;
-import com.seibel.distanthorizons.common.wrappers.modAccessor.IGregTechCommonAccessor;
-import com.seibel.distanthorizons.common.wrappers.modAccessor.IGtnhLibCommonAccessor;
-import com.seibel.distanthorizons.common.wrappers.modAccessor.IHodgePodgeCommonAccessor;
-import com.seibel.distanthorizons.common.wrappers.modAccessor.IRpleCommonAccessor;
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.*;
-import com.seibel.distanthorizons.core.wrapperInterfaces.modLoader.IForgeMain;
-import com.seibel.distanthorizons.forge17.modAccessor.*;
+import com.ryzzxcoding.horyx.common.wrappers.block.IBiomeHandler;
+import com.ryzzxcoding.horyx.common.wrappers.modAccessor.IGregTechCommonAccessor;
+import com.ryzzxcoding.horyx.common.wrappers.modAccessor.IGtnhLibCommonAccessor;
+import com.ryzzxcoding.horyx.common.wrappers.modAccessor.IHodgePodgeCommonAccessor;
+import com.ryzzxcoding.horyx.common.wrappers.modAccessor.IRpleCommonAccessor;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.*;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modLoader.IForgeMain;
+import com.ryzzxcoding.horyx.forge17.modAccessor.*;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.world.World;
 import net.minecraftforge.common.ForgeChunkManager;
 
-import com.seibel.distanthorizons.common.AbstractModInitializer;
-import com.seibel.distanthorizons.common.util.threading.ServerThreadTaskHandler;
-import com.seibel.distanthorizons.core.api.internal.ServerApi;
-import com.seibel.distanthorizons.core.dependencyInjection.SingletonInjector;
-import com.seibel.distanthorizons.core.wrapperInterfaces.misc.IPluginPacketSender;
+import com.ryzzxcoding.horyx.common.AbstractModInitializer;
+import com.ryzzxcoding.horyx.common.util.threading.ServerThreadTaskHandler;
+import com.ryzzxcoding.horyx.core.api.internal.ServerApi;
+import com.ryzzxcoding.horyx.core.dependencyInjection.SingletonInjector;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.misc.IPluginPacketSender;
 
 import cpw.mods.fml.common.FMLCommonHandler;
 import cpw.mods.fml.common.Loader;

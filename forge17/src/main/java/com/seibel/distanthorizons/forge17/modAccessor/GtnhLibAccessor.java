@@ -1,7 +1,7 @@
-package com.seibel.distanthorizons.forge17.modAccessor;
+package com.ryzzxcoding.horyx.forge17.modAccessor;
 
-import com.seibel.distanthorizons.common.wrappers.modAccessor.IGtnhLibCommonAccessor;
-import com.seibel.distanthorizons.core.enums.MinecraftTextFormat;
+import com.ryzzxcoding.horyx.common.wrappers.modAccessor.IGtnhLibCommonAccessor;
+import com.ryzzxcoding.horyx.core.enums.MinecraftTextFormat;
 
 import com.gtnewhorizon.gtnhlib.util.AboveHotbarHUD;
 

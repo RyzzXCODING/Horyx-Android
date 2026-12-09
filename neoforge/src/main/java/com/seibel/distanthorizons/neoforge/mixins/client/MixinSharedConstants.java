@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.neoforge.mixins.client;
+package com.ryzzxcoding.horyx.neoforge.mixins.client;
 
 #if MC_VER <= MC_1_21_10
 import net.minecraft.world.entity.Entity;
@@ -9,9 +9,9 @@ public class MixinSharedConstants
 { /* not present in older MC versions */ }
 #elif MC_VER <= MC_26_3_0
 
-import com.seibel.distanthorizons.core.logging.DhLogger;
-import com.seibel.distanthorizons.core.logging.DhLoggerBuilder;
-import com.seibel.distanthorizons.coreapi.ModInfo;
+import com.ryzzxcoding.horyx.core.logging.DhLogger;
+import com.ryzzxcoding.horyx.core.logging.DhLoggerBuilder;
+import com.ryzzxcoding.horyx.coreapi.ModInfo;
 import net.minecraft.SharedConstants;
 import org.spongepowered.asm.mixin.*;
 import org.spongepowered.asm.mixin.injection.At;

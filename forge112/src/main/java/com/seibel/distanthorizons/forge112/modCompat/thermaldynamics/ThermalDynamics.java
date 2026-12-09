@@ -1,11 +1,11 @@
-package com.seibel.distanthorizons.forge112.modCompat.thermaldynamics;
+package com.ryzzxcoding.horyx.forge112.modCompat.thermaldynamics;
 
 import cofh.thermaldynamics.duct.TDDucts;
-import com.seibel.distanthorizons.common.wrappers.block.ClientBlockStateColorCache;
+import com.ryzzxcoding.horyx.common.wrappers.block.ClientBlockStateColorCache;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
 
-import static com.seibel.distanthorizons.common.wrappers.block.ClientBlockStateColorCache.calculateColorFromTexture;
+import static com.ryzzxcoding.horyx.common.wrappers.block.ClientBlockStateColorCache.calculateColorFromTexture;
 
 public class ThermalDynamics
 {

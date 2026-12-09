@@ -8,7 +8,7 @@ import java.util.function.Function
 import java.util.function.Predicate
 import groovy.json.JsonSlurper
 
-import com.seibel.distanthorizons.GenerateLWJGLAbstraction
+import com.ryzzxcoding.horyx.GenerateLWJGLAbstraction
 
 // Convention plugin for all MC-facing subprojects (common + loaders).
 // Common uses this directly; loaders use it via unimined-fabric/forge/neoforge.
@@ -174,19 +174,19 @@ if (isNotCommonProject) {
                 'Implementation-Title': rootProject.mod_name,
                 'Implementation-Version': rootProject.mod_version,
                 'Multi-Release': true,
-                'Main-Class': 'com.seibel.distanthorizons.core.jar.JarMain',
+                'Main-Class': 'com.ryzzxcoding.horyx.core.jar.JarMain',
             )
             if (project.name == "forge112") {
                 attributes(
-                    'MixinConnector': 'com.seibel.distanthorizons.forge112.DistantHorizonsMixinConnector',
-                    'FMLCorePlugin': 'com.seibel.distanthorizons.forge112.DistantHorizonsLoadingPlugin',
+                    'MixinConnector': 'com.ryzzxcoding.horyx.forge112.DistantHorizonsMixinConnector',
+                    'FMLCorePlugin': 'com.ryzzxcoding.horyx.forge112.DistantHorizonsLoadingPlugin',
                     'FMLCorePluginContainsFMLMod': true,
                     'FMLAT': "${gradle.ext.accessWidenerVersion}.distanthorizons_at.cfg",
                     'ForceLoadAsMod': true
                 )
             } else if (project.name == "forge17") {
                 attributes(
-                    'FMLCorePlugin': 'com.seibel.distanthorizons.DistantHorizonsTweaker',
+                    'FMLCorePlugin': 'com.ryzzxcoding.horyx.DistantHorizonsTweaker',
                     'FMLCorePluginContainsFMLMod': true,
                     'FMLAT': "${gradle.ext.accessWidenerVersion}.distanthorizons_at.cfg",
                     'ForceLoadAsMod': true,
@@ -290,7 +290,7 @@ if (isNotCommonProject) {
         } else {
             fabric {
                 loader gradle.ext.fabric_loader_version
-                accessWidener project.file("src/main/resources/${gradle.ext.accessWidenerVersion}.distanthorizons.accesswidener")
+                accessWidener project.file("src/main/resources/${gradle.ext.accessWidenerVersion}.horyx.accesswidener")
             }
         }
         defaultRemapJar = false
@@ -758,7 +758,7 @@ if (isNotCommonProject) {
             neoforge_version_range       : rootProject.neoforge_version_range,
             neoforge_dependencies        : rootProject.neoforge_dependencies,
             
-            logo_path                    : "assets/distanthorizons/icon.png",
+            logo_path                    : "assets/horyx/icon.png",
         ]
 
         inputs.properties replaceProperties
@@ -769,7 +769,7 @@ if (isNotCommonProject) {
 
         // Remove unused access wideners/transformers
         exclude { file ->
-            if ((file.name.contains(".distanthorizons.accesswidener") && file.name != "${rootProject.accessWidenerVersion}.distanthorizons.accesswidener")) {
+            if ((file.name.contains(".horyx.accesswidener") && file.name != "${rootProject.accessWidenerVersion}.horyx.accesswidener")) {
                 return true
             }
             if (file.name.contains(".distanthorizons_at.cfg") && file.name != "${rootProject.accessWidenerVersion}.distanthorizons_at.cfg") {
@@ -783,9 +783,9 @@ if (isNotCommonProject) {
     // ==================== Resource Copy Tasks ====================
 
     // task copyCommonLoaderResources(type: Copy) {
-    //     from project(":common").file("src/main/resources/${rootProject.accessWidenerVersion}.distanthorizons.accesswidener")
+    //     from project(":common").file("src/main/resources/${rootProject.accessWidenerVersion}.horyx.accesswidener")
     //     into(file(project.file("build/resources/main")))
-    //     rename "${rootProject.accessWidenerVersion}.distanthorizons.accesswidener", "distanthorizons.accesswidener"
+    //     rename "${rootProject.accessWidenerVersion}.horyx.accesswidener", "distanthorizons.accesswidener"
     // }
 
     task copyCoreResources(type: Copy) {
@@ -796,9 +796,9 @@ if (isNotCommonProject) {
     tasks.register("convertJsonToLang") {
         dependsOn(copyCoreResources)
 
-        File inputDirectory = project.file("build/resources/main/assets/distanthorizons/lang")
+        File inputDirectory = project.file("build/resources/main/assets/horyx/lang")
         File outputDirectory = project.file("build/generated/legacyLang")
-        inputs.dir(project(":core").file("src/main/resources/assets/distanthorizons/lang"))
+        inputs.dir(project(":core").file("src/main/resources/assets/horyx/lang"))
         inputs.property("minecraftVersion", gradle.ext.minecraft_version)
         outputs.dir(outputDirectory)
         doLast {

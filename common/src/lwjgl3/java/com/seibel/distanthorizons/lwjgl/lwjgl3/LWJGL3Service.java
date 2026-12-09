@@ -1,7 +1,7 @@
-package com.seibel.distanthorizons.lwjgl.lwjgl3;
+package com.ryzzxcoding.horyx.lwjgl.lwjgl3;
 
-import com.seibel.distanthorizons.lwjgl.*;
-import com.seibel.distanthorizons.lwjgl.GL33;
+import com.ryzzxcoding.horyx.lwjgl.*;
+import com.ryzzxcoding.horyx.lwjgl.GL33;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.lwjgl.PointerBuffer;

@@ -1,23 +1,23 @@
-package com.seibel.distanthorizons.forge17;
+package com.ryzzxcoding.horyx.forge17;
 
 import java.nio.FloatBuffer;
 
-import com.seibel.distanthorizons.common.commonMixins.MixinVanillaFogCommon;
-import com.seibel.distanthorizons.common.wrappers.minecraft.MinecraftRenderWrapper;
-import com.seibel.distanthorizons.core.dependencyInjection.ModAccessorInjector;
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.IAngelicaAccessor;
-import com.seibel.distanthorizons.coreapi.ModInfo;
-import com.seibel.distanthorizons.lwjgl.GL32;
+import com.ryzzxcoding.horyx.common.commonMixins.MixinVanillaFogCommon;
+import com.ryzzxcoding.horyx.common.wrappers.minecraft.MinecraftRenderWrapper;
+import com.ryzzxcoding.horyx.core.dependencyInjection.ModAccessorInjector;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.IAngelicaAccessor;
+import com.ryzzxcoding.horyx.coreapi.ModInfo;
+import com.ryzzxcoding.horyx.lwjgl.GL32;
 import net.minecraft.client.Minecraft;
 
 import org.joml.Matrix4f;
 
-import com.seibel.distanthorizons.common.wrappers.McObjectConverter;
-import com.seibel.distanthorizons.common.wrappers.world.ClientLevelWrapper;
-import com.seibel.distanthorizons.core.api.internal.ClientApi;
-import com.seibel.distanthorizons.core.util.math.DhMat4f;
+import com.ryzzxcoding.horyx.common.wrappers.McObjectConverter;
+import com.ryzzxcoding.horyx.common.wrappers.world.ClientLevelWrapper;
+import com.ryzzxcoding.horyx.core.api.internal.ClientApi;
+import com.ryzzxcoding.horyx.core.util.math.DhMat4f;
 
-import static com.seibel.distanthorizons.lwjgl.LWJGLServiceProvider.LWJGL;
+import static com.ryzzxcoding.horyx.lwjgl.LWJGLServiceProvider.LWJGL;
 
 public class RenderHelper 
 {

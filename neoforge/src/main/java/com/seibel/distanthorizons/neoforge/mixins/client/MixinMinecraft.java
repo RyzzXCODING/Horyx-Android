@@ -1,7 +1,7 @@
-package com.seibel.distanthorizons.neoforge.mixins.client;
+package com.ryzzxcoding.horyx.neoforge.mixins.client;
 
-import com.seibel.distanthorizons.common.commonMixins.DhUpdateScreenBase;
-import com.seibel.distanthorizons.core.jar.updater.SelfUpdater;
+import com.ryzzxcoding.horyx.common.commonMixins.DhUpdateScreenBase;
+import com.ryzzxcoding.horyx.core.jar.updater.SelfUpdater;
 import net.minecraft.client.Minecraft;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

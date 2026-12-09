@@ -1,10 +1,10 @@
-package com.seibel.distanthorizons.lwjgl.lwjgl2;
+package com.ryzzxcoding.horyx.lwjgl.lwjgl2;
 
-import com.seibel.distanthorizons.lwjgl.*;
+import com.ryzzxcoding.horyx.lwjgl.*;
 import org.lwjgl.BufferUtils;
-import com.seibel.distanthorizons.lwjgl.lwjgl2.memory.MemoryStack;
-import com.seibel.distanthorizons.lwjgl.lwjgl2.memory.MemoryUtilities;
-import com.seibel.distanthorizons.lwjgl.lwjgl2.memory.Pointer;
+import com.ryzzxcoding.horyx.lwjgl.lwjgl2.memory.MemoryStack;
+import com.ryzzxcoding.horyx.lwjgl.lwjgl2.memory.MemoryUtilities;
+import com.ryzzxcoding.horyx.lwjgl.lwjgl2.memory.Pointer;
 import it.unimi.dsi.fastutil.longs.Long2ObjectOpenHashMap;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;

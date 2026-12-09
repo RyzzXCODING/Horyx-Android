@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge112.mixins.common;
+package com.ryzzxcoding.horyx.forge112.mixins.common;
 
 import net.minecraft.world.storage.ThreadedFileIOBase;
 import org.spongepowered.asm.mixin.Mixin;

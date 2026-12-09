@@ -17,7 +17,7 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.neoforge.mixins.client;
+package com.ryzzxcoding.horyx.neoforge.mixins.client;
 
 #if MC_VER <= MC_1_21_11
 import net.minecraft.world.entity.Entity;
@@ -28,10 +28,10 @@ public class MixinGameRenderer {}
 
 #else
 import com.mojang.blaze3d.vertex.PoseStack;
-import com.seibel.distanthorizons.common.wrappers.McObjectConverter;
-import com.seibel.distanthorizons.common.wrappers.minecraft.MinecraftRenderWrapper;
-import com.seibel.distanthorizons.common.wrappers.world.ClientLevelWrapper;
-import com.seibel.distanthorizons.core.api.internal.ClientApi;
+import com.ryzzxcoding.horyx.common.wrappers.McObjectConverter;
+import com.ryzzxcoding.horyx.common.wrappers.minecraft.MinecraftRenderWrapper;
+import com.ryzzxcoding.horyx.common.wrappers.world.ClientLevelWrapper;
+import com.ryzzxcoding.horyx.core.api.internal.ClientApi;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.player.LocalPlayer;
@@ -50,8 +50,8 @@ import org.spongepowered.asm.mixin.injection.callback.LocalCapture;
 #if MC_VER <= MC_26_2_0
 #else
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.seibel.distanthorizons.common.commonMixins.MixinProjectionMatrixBufferCommon;
-import com.seibel.distanthorizons.common.wrappers.minecraft.MinecraftClientWrapper;
+import com.ryzzxcoding.horyx.common.commonMixins.MixinProjectionMatrixBufferCommon;
+import com.ryzzxcoding.horyx.common.wrappers.minecraft.MinecraftClientWrapper;
 import net.minecraft.client.renderer.state.level.PlayerRenderState;
 #endif
 

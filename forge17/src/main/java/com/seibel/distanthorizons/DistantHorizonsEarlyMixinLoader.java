@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons;
+package com.ryzzxcoding.horyx;
 
 import java.util.List;
 import java.util.Map;
@@ -6,7 +6,7 @@ import java.util.Set;
 
 import com.gtnewhorizon.gtnhmixins.IEarlyMixinLoader;
 import com.gtnewhorizon.gtnhmixins.builders.IMixins;
-import com.seibel.distanthorizons.forge17.Mixins;
+import com.ryzzxcoding.horyx.forge17.Mixins;
 
 import cpw.mods.fml.relauncher.IFMLLoadingPlugin;
 

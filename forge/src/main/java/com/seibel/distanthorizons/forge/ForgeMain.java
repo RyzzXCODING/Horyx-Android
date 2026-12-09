@@ -17,18 +17,18 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge;
+package com.ryzzxcoding.horyx.forge;
 
 import com.mojang.brigadier.CommandDispatcher;
-import com.seibel.distanthorizons.common.AbstractModInitializer;
-import com.seibel.distanthorizons.common.wrappers.gui.GetConfigScreen;
-import com.seibel.distanthorizons.core.dependencyInjection.ModAccessorInjector;
-import com.seibel.distanthorizons.core.dependencyInjection.SingletonInjector;
-import com.seibel.distanthorizons.core.wrapperInterfaces.misc.IPluginPacketSender;
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.*;
-import com.seibel.distanthorizons.coreapi.ModInfo;
+import com.ryzzxcoding.horyx.common.AbstractModInitializer;
+import com.ryzzxcoding.horyx.common.wrappers.gui.GetConfigScreen;
+import com.ryzzxcoding.horyx.core.dependencyInjection.ModAccessorInjector;
+import com.ryzzxcoding.horyx.core.dependencyInjection.SingletonInjector;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.misc.IPluginPacketSender;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.*;
+import com.ryzzxcoding.horyx.coreapi.ModInfo;
 
-import com.seibel.distanthorizons.forge.wrappers.modAccessor.*;
+import com.ryzzxcoding.horyx.forge.wrappers.modAccessor.*;
 
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.server.MinecraftServer;

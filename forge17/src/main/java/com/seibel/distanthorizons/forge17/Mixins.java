@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge17;
+package com.ryzzxcoding.horyx.forge17;
 
 import org.jetbrains.annotations.NotNull;
 

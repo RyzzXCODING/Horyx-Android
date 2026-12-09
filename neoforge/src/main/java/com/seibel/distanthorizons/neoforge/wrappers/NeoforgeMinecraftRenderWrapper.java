@@ -1,9 +1,9 @@
-package com.seibel.distanthorizons.neoforge.wrappers;
+package com.ryzzxcoding.horyx.neoforge.wrappers;
 
-import com.seibel.distanthorizons.common.wrappers.minecraft.MinecraftRenderWrapper;
-import com.seibel.distanthorizons.core.logging.DhLoggerBuilder;
+import com.ryzzxcoding.horyx.common.wrappers.minecraft.MinecraftRenderWrapper;
+import com.ryzzxcoding.horyx.core.logging.DhLoggerBuilder;
 import net.minecraft.client.Minecraft;
-import com.seibel.distanthorizons.core.logging.DhLogger;
+import com.ryzzxcoding.horyx.core.logging.DhLogger;
 
 #if MC_VER < MC_1_21_9
 #elif MC_VER <= MC_26_2_0

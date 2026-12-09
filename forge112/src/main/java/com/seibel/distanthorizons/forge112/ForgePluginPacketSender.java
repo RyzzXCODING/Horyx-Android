@@ -17,13 +17,13 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge112;
+package com.ryzzxcoding.horyx.forge112;
 
-import com.seibel.distanthorizons.common.AbstractPluginPacketSender;
-import com.seibel.distanthorizons.common.wrappers.misc.ServerPlayerWrapper;
-import com.seibel.distanthorizons.core.network.messages.AbstractNetworkMessage;
-import com.seibel.distanthorizons.core.network.messages.MessageRegistry;
-import com.seibel.distanthorizons.core.wrapperInterfaces.misc.IServerPlayerWrapper;
+import com.ryzzxcoding.horyx.common.AbstractPluginPacketSender;
+import com.ryzzxcoding.horyx.common.wrappers.misc.ServerPlayerWrapper;
+import com.ryzzxcoding.horyx.core.network.messages.AbstractNetworkMessage;
+import com.ryzzxcoding.horyx.core.network.messages.MessageRegistry;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.misc.IServerPlayerWrapper;
 import io.netty.buffer.ByteBuf;
 import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraftforge.fml.common.network.NetworkRegistry;

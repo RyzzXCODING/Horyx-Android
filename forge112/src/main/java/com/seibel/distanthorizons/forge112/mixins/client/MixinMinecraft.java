@@ -1,10 +1,10 @@
-package com.seibel.distanthorizons.forge112.mixins.client;
+package com.ryzzxcoding.horyx.forge112.mixins.client;
 
-import com.seibel.distanthorizons.common.commonMixins.DhUpdateScreenBase;
-import com.seibel.distanthorizons.core.config.Config;
-import com.seibel.distanthorizons.core.dependencyInjection.SingletonInjector;
-import com.seibel.distanthorizons.core.jar.updater.SelfUpdater;
-import com.seibel.distanthorizons.core.wrapperInterfaces.minecraft.IMinecraftSharedWrapper;
+import com.ryzzxcoding.horyx.common.commonMixins.DhUpdateScreenBase;
+import com.ryzzxcoding.horyx.core.config.Config;
+import com.ryzzxcoding.horyx.core.dependencyInjection.SingletonInjector;
+import com.ryzzxcoding.horyx.core.jar.updater.SelfUpdater;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.minecraft.IMinecraftSharedWrapper;
 import net.minecraft.client.Minecraft;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

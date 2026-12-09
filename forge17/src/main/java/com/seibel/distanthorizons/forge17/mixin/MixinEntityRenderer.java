@@ -1,7 +1,7 @@
-package com.seibel.distanthorizons.forge17.mixin;
+package com.ryzzxcoding.horyx.forge17.mixin;
 
-import com.seibel.distanthorizons.core.dependencyInjection.ModAccessorInjector;
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.IRpleAccessor;
+import com.ryzzxcoding.horyx.core.dependencyInjection.ModAccessorInjector;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.IRpleAccessor;
 import net.minecraft.client.renderer.EntityRenderer;
 import net.minecraft.client.renderer.texture.DynamicTexture;
 
@@ -13,8 +13,8 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import com.llamalad7.mixinextras.sugar.Local;
-import com.seibel.distanthorizons.forge17.RenderHelper;
-import com.seibel.distanthorizons.forge17.ForgeMain;
+import com.ryzzxcoding.horyx.forge17.RenderHelper;
+import com.ryzzxcoding.horyx.forge17.ForgeMain;
 
 import cpw.mods.fml.common.eventhandler.Event;
 import cpw.mods.fml.common.eventhandler.EventBus;

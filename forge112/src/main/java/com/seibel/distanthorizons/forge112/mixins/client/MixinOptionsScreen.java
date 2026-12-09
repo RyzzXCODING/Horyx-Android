@@ -17,12 +17,12 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.forge112.mixins.client;
+package com.ryzzxcoding.horyx.forge112.mixins.client;
 
-import com.seibel.distanthorizons.common.wrappers.gui.GetConfigScreen;
-import com.seibel.distanthorizons.common.wrappers.gui.TexturedButtonWidget;
-import com.seibel.distanthorizons.core.config.Config;
-import com.seibel.distanthorizons.coreapi.ModInfo;
+import com.ryzzxcoding.horyx.common.wrappers.gui.GetConfigScreen;
+import com.ryzzxcoding.horyx.common.wrappers.gui.TexturedButtonWidget;
+import com.ryzzxcoding.horyx.core.config.Config;
+import com.ryzzxcoding.horyx.coreapi.ModInfo;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiButton;
 import net.minecraft.client.gui.GuiOptions;

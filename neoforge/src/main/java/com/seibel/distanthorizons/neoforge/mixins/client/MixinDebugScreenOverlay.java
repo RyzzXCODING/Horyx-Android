@@ -1,7 +1,7 @@
-package com.seibel.distanthorizons.neoforge.mixins.client;
+package com.ryzzxcoding.horyx.neoforge.mixins.client;
 
 #if MC_VER < MC_1_21_9
-import com.seibel.distanthorizons.core.logging.f3.F3Screen;
+import com.ryzzxcoding.horyx.core.logging.f3.F3Screen;
 import net.minecraft.client.gui.components.DebugScreenOverlay;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

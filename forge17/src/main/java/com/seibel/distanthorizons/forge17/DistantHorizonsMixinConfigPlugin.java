@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge17;
+package com.ryzzxcoding.horyx.forge17;
 
 //import com.gtnewhorizons.retrofuturabootstrap.SharedConfig;
 import org.apache.logging.log4j.LogManager;
@@ -19,8 +19,8 @@ public class DistantHorizonsMixinConfigPlugin implements IMixinConfigPlugin
 	{
 		LOGGER.info("Loaded DistantHorizons mixin plugin");
 /*		var handle = SharedConfig.getRfbTransformers().stream().filter(transformer -> transformer.id().equals("lwjgl3ify:redirect")).findFirst().orElseThrow();
-		handle.exclusions().add("com.seibel.distanthorizons.main");
-		handle.exclusions().add("com.seibel.distanthorizons.lwjgl.lwjgl3");*/
+		handle.exclusions().add("com.ryzzxcoding.horyx.main");
+		handle.exclusions().add("com.ryzzxcoding.horyx.lwjgl.lwjgl3");*/
 	}
 	@Override
 	public String getRefMapperConfig()

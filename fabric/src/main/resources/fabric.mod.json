@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "id": "distanthorizons",
+    "id": "horyx",
     "version": "${version}",
 
     "provides": [ "lod" ],
@@ -17,25 +17,25 @@
     },
     
     "license": "LGPL-3",
-    "icon": "assets/distanthorizons/icon.png",
+    "icon": "assets/horyx/icon.png",
     
-    "accessWidener": "${accessWidenerVersion}.distanthorizons.accesswidener",
+    "accessWidener": "${accessWidenerVersion}.horyx.accesswidener",
     
     "environment": "*",
     "entrypoints": {
         "client": [
-            "com.seibel.distanthorizons.fabric.FabricMain"
+            "com.ryzzxcoding.horyx.fabric.FabricMain"
         ],
         "server": [
-            "com.seibel.distanthorizons.fabric.FabricMain"
+            "com.ryzzxcoding.horyx.fabric.FabricMain"
         ],
         "modmenu": [
-            "com.seibel.distanthorizons.fabric.wrappers.config.ModMenuIntegration"
+            "com.ryzzxcoding.horyx.fabric.wrappers.config.ModMenuIntegration"
         ]
     },
     
     "mixins": [
-        "DistantHorizons.fabric.mixins.json"
+        "Horyx.fabric.mixins.json"
     ],
     
     "depends": {

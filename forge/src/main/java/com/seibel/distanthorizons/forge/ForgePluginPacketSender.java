@@ -1,9 +1,9 @@
-package com.seibel.distanthorizons.forge;
+package com.ryzzxcoding.horyx.forge;
 
-import com.seibel.distanthorizons.common.AbstractPluginPacketSender;
-import com.seibel.distanthorizons.common.wrappers.misc.ServerPlayerWrapper;
-import com.seibel.distanthorizons.core.network.messages.AbstractNetworkMessage;
-import com.seibel.distanthorizons.core.wrapperInterfaces.misc.IServerPlayerWrapper;
+import com.ryzzxcoding.horyx.common.AbstractPluginPacketSender;
+import com.ryzzxcoding.horyx.common.wrappers.misc.ServerPlayerWrapper;
+import com.ryzzxcoding.horyx.core.network.messages.AbstractNetworkMessage;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.misc.IServerPlayerWrapper;
 import net.minecraft.server.level.ServerPlayer;
 
 #if MC_VER >= MC_1_20_2

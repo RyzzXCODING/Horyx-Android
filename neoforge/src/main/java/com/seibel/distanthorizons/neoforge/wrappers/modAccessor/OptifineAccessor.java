@@ -17,12 +17,12 @@
  *    along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package com.seibel.distanthorizons.neoforge.wrappers.modAccessor;
+package com.ryzzxcoding.horyx.neoforge.wrappers.modAccessor;
 
 import java.util.HashSet;
 
-import com.seibel.distanthorizons.core.pos.DhChunkPos;
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.AbstractOptifineAccessor;
+import com.ryzzxcoding.horyx.core.pos.DhChunkPos;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.AbstractOptifineAccessor;
 
 public class OptifineAccessor extends AbstractOptifineAccessor
 {

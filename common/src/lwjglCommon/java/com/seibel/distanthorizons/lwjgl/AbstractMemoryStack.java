@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.lwjgl;
+package com.ryzzxcoding.horyx.lwjgl;
 
 import java.nio.ByteBuffer;
 import java.nio.FloatBuffer;

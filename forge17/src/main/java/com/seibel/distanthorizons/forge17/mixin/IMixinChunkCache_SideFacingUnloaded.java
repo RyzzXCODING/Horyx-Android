@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge17.mixin;
+package com.ryzzxcoding.horyx.forge17.mixin;
 
 import net.minecraft.world.ChunkCache;
 import net.minecraft.world.chunk.Chunk;

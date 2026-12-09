@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge112.modCompat.quark;
+package com.ryzzxcoding.horyx.forge112.modCompat.quark;
 
 import vazkii.quark.client.feature.GreenerGrass;
 

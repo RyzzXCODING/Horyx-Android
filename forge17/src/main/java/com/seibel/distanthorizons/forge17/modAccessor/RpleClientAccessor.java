@@ -1,6 +1,6 @@
-package com.seibel.distanthorizons.forge17.modAccessor;
+package com.ryzzxcoding.horyx.forge17.modAccessor;
 
-import com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.IRpleAccessor;
+import com.ryzzxcoding.horyx.core.wrapperInterfaces.modAccessor.IRpleAccessor;
 import net.minecraft.client.renderer.texture.DynamicTexture;
 
 import com.falsepattern.rple.api.client.RPLELightMapAPI;

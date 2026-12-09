@@ -1,4 +1,4 @@
-package com.seibel.distanthorizons.forge17.mixin;
+package com.ryzzxcoding.horyx.forge17.mixin;
 
 import net.minecraft.client.renderer.texture.TextureAtlasSprite;
 import net.minecraft.client.renderer.texture.TextureMap;
@@ -10,7 +10,7 @@ import org.spongepowered.asm.mixin.injection.At;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-import com.seibel.distanthorizons.common.wrappers.interfaces.IMixinTextureAtlasSprite;
+import com.ryzzxcoding.horyx.common.wrappers.interfaces.IMixinTextureAtlasSprite;
 
 @Mixin(TextureMap.class)
 public class MixinTextureMap 

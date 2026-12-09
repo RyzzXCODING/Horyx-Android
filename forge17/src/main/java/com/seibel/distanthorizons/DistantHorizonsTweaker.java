@@ -1,11 +1,11 @@
-package com.seibel.distanthorizons;
+package com.ryzzxcoding.horyx;
 
 import java.awt.GraphicsEnvironment;
 import java.io.File;
 import java.lang.reflect.Method;
 import java.util.Map;
 
-import com.seibel.distanthorizons.common.wrappers.gui.NativeDialogUtil;
+import com.ryzzxcoding.horyx.common.wrappers.gui.NativeDialogUtil;
 import cpw.mods.fml.relauncher.CoreModManager;
 import cpw.mods.fml.relauncher.IFMLLoadingPlugin;
 import net.minecraft.launchwrapper.Launch;

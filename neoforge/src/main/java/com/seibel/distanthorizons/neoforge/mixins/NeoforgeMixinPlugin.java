@@ -1,8 +1,8 @@
-package com.seibel.distanthorizons.neoforge.mixins;
+package com.ryzzxcoding.horyx.neoforge.mixins;
 
-import com.seibel.distanthorizons.common.commonMixins.AbstractDhMixinPlugin;
-import com.seibel.distanthorizons.core.logging.DhLogger;
-import com.seibel.distanthorizons.core.logging.DhLoggerBuilder;
+import com.ryzzxcoding.horyx.common.commonMixins.AbstractDhMixinPlugin;
+import com.ryzzxcoding.horyx.core.logging.DhLogger;
+import com.ryzzxcoding.horyx.core.logging.DhLoggerBuilder;
 import org.objectweb.asm.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 import org.spongepowered.asm.mixin.extensibility.IMixinInfo;

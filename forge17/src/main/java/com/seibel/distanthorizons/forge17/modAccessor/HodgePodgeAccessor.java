@@ -1,8 +1,8 @@
-package com.seibel.distanthorizons.forge17.modAccessor;
+package com.ryzzxcoding.horyx.forge17.modAccessor;
 
-import com.seibel.distanthorizons.common.wrappers.modAccessor.IHodgePodgeCommonAccessor;
-import com.seibel.distanthorizons.core.logging.DhLogger;
-import com.seibel.distanthorizons.core.logging.DhLoggerBuilder;
+import com.ryzzxcoding.horyx.common.wrappers.modAccessor.IHodgePodgeCommonAccessor;
+import com.ryzzxcoding.horyx.core.logging.DhLogger;
+import com.ryzzxcoding.horyx.core.logging.DhLoggerBuilder;
 import net.minecraftforge.common.ForgeChunkManager;
 
 import com.mitchej123.hodgepodge.SimulationDistanceHelper;
