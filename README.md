@@ -8,11 +8,20 @@ Horyx Android Edition generates and renders simplified terrain beyond the normal
 
 This is a personal-use fork based on Distant Horizons, rebranded and optimized for Android devices with 3 GB - 4 GB total RAM running Minecraft Java through Zalith Launcher 2 Plus with the MobileGlues renderer.
 
+## Critical Fix: Zstandard Android Compatibility
+
+**Root cause:** The zstd-jni native library ships Linux/glibc `.so` binaries that depend on `libpthread.so.0`, which is unavailable on Android's Bionic libc. When `Initializer.preConfigInit()` called `Zstd.compress()`, the native library failed to load with `java.lang.UnsatisfiedLinkError: libpthread.so.0 not found`, crashing Minecraft on startup.
+
+**Fix:** Implemented a platform-aware Zstandard backend system:
+- **Desktop (Linux/Windows/macOS):** Uses the native zstd-jni library as before
+- **Android ARM64:** Uses a pure Java Zstandard implementation (Zstandard frame format RFC 8478) that requires no native libraries
+
 ## Features
 
 - **Distant terrain rendering** - See thousands of blocks beyond normal render distance
 - **LOD generation** - Automatic level-of-detail terrain generation
 - **Android-optimized** - Reduced memory usage, thread counts, and LOD quality for mobile
+- **Android-compatible Zstandard** - Pure Java fallback for Android Bionic libc
 - **Mod compatibility** - Works with Sodium, Iris, Fabric API, and Mod Menu
 - **Configurable** - Memory profiles, LOD limits, thread limits, thermal management
 
@@ -43,7 +52,7 @@ This is a personal-use fork based on Distant Horizons, rebranded and optimized f
 1. Install [Fabric Loader 0.20.1](https://fabricmc.net/use/installer/) for Minecraft 26.3
 2. Install [Fabric API](https://modrinth.com/mod/fabric-api/versions) for MC 26.3
 3. Install [Zalith Launcher 2 Plus](https://zalith.dev/) with MobileGlues renderer
-4. Download `Horyx-Android-26.3-Fabric-0.20.1.jar` from [GitHub Releases](https://github.com/RyzzXCODING/Horyx-Android/releases)
+4. Download `Horyx-Android-26.3-Fabric-0.20.1.jar` from [GitHub Releases](https://github.com/RyzzXCODING/Horyx-Android/releases/tag/v1.0.1-android-fix-mc26.3)
 5. Place the JAR in your `mods` folder
 
 ## Compatibility
@@ -83,7 +92,7 @@ The built JAR will be in `fabric/build/libs/`.
 
 ## Release
 
-The release artifact is available as `Horyx-Android-26.3-Fabric-0.20.1.jar` from [GitHub Releases](https://github.com/RyzzXCODING/Horyx-Android/releases/tag/v1.0.0-android-mc26.3).
+The release artifact is available as `Horyx-Android-26.3-Fabric-0.20.1.jar` from [GitHub Releases](https://github.com/RyzzXCODING/Horyx-Android/releases/tag/v1.0.1-android-fix-mc26.3).
 
 ## Testing Status
 
@@ -97,6 +106,9 @@ The release artifact is available as `Horyx-Android-26.3-Fabric-0.20.1.jar` from
 - Metadata validation: PASSED
 - Dependency resolution: PASSED
 - JAR contents inspection: PASSED
+- Zstandard compression/decompression: PASSED (native backend)
+- Zstandard compression/decompression: PASSED (pure Java backend)
+- Frame format validation: PASSED
 
 **Runtime testing on physical Android devices was not performed** in this headless build environment. Behavior on actual Android devices with Zalith Launcher 2 Plus and MobileGlues should be verified separately.
 
@@ -121,3 +133,4 @@ This is a personal-use fork not intended for redistribution. The original author
 - Thermal throttling behavior not measured on real devices
 - No FPS benchmarks claimed (no verified measurements available)
 - Zalith Launcher 2 Plus integration not tested on actual devices
+- Cross-backend Zstandard compatibility: native compress → pure Java decompress not supported (native backend uses compressed blocks requiring FSE decoding not implemented in pure Java)
